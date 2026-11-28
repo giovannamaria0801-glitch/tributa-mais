@@ -16,7 +16,7 @@
    "versao_anterior": "98902eec791bc9636722c4f7129b16a81128732d0cd99d8786d2e6b7d010cd92",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -71,7 +71,7 @@
    "versao_anterior": "c297ea7c22c58d4174ec0ae403d463d291b4d5a3db70bf1f56f744461c830951",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -113,10 +113,10 @@
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "25b274afe726550b84256f60f24a105297aa1cf36a7828d50c30c9a26ff8c938",
+   "versao_anterior": "3c2822bd0e7fc7215e2a11a85fff47e2ca2bb447f374a213f22ad3a7c393f7fd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "atualizado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -125,6 +125,16 @@
     },
     {
      "em": "2026-11-27T19:47:44+00:00",
+     "evento": "alterada",
+     "hash": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca"
+    },
+    {
+     "em": "2026-11-28T18:40:11+00:00",
+     "evento": "alterada",
+     "hash": "3c2822bd0e7fc7215e2a11a85fff47e2ca2bb447f374a213f22ad3a7c393f7fd"
+    },
+    {
+     "em": "2026-11-28T18:40:11+00:00",
      "evento": "alterada",
      "hash": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca"
     }
@@ -146,7 +156,7 @@
    "versao_anterior": "7d2e6d5ce59847717f3a3382de400f131cd4f01c8993744f05632d6ec8527059",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -216,7 +226,7 @@
    "versao_anterior": "2e8a16fa43455e0178b87d4e9aef24f94f80dbb6ab7a1905c1eca1c9dbb452c7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -261,7 +271,7 @@
    "versao_anterior": "0f8520a646d6648caaafb15a33b01620a37b76a8caefc1fa64a3c5da653286c6",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -306,7 +316,7 @@
    "versao_anterior": "bc0bcb520a7a900b75e22c3d3cb424ab937b04be0bdb77a2e8354a3b41c6c4b6",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -411,7 +421,7 @@
    "versao_anterior": "82fcffc419cdc51e784f39266ca863f358c1ecaee28dfb15a5f621ce4a9c5aa3",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -466,7 +476,7 @@
    "versao_anterior": "711db59d4c4828ccbce197df8abaceca919ee899c06ad9c5756326b4bf492b6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-25T20:22:13+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -606,7 +616,7 @@
    "versao_anterior": "f59a7b23caa9650e6c4212a445845ca00f910d7fe38a111ab1d3f8d4943fc216",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -636,7 +646,7 @@
    "versao_anterior": "1ff38e408fccb8590ccfc5279ffdca251d201bfc44ccd7e85321c30e84d6ba4e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -666,7 +676,7 @@
    "versao_anterior": "87be70e9b8ed15120ce5d1be7173f4c26463dac3390d8a4e43d2df522af351bd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -696,7 +706,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -721,7 +731,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -891,7 +901,7 @@
    "versao_anterior": "de28da96983999f811eb5d92c08b59ec82a98437ac671a2d754d484e294e5a0b",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -944,14 +954,14 @@
    "publicado_em": null,
    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "ab584f292accb940dea52b16a3c3e8924b4785ed56972443593620ec6be833a7",
+   "hash": "5b29bd42f0fc363af21916c5694240764f7cafb284b9e90ce2ee0257bbe8f2eb",
    "referencia": "Simples Nacional\nSimples Nacional\nTexto da pesquisa\nServiços Públicos\nConsulta Optantes\nPGMEI - Programa Gerador do DAS para o MEI\nDASN SIMEI - Declaração Anual para o MEI\nServiços com Controle de Acesso\nSimples Nacional\nSimei\nEntes Federados\nPortal dos Entes Federados\nConvênios\nNotícias\nConteúdo de Apoio\nManuais\nLegislação\nEstatísticas\nAgenda\nCanais de Atendimento\nPerguntas Frequentes\nFale Conosco\nOuvidoria\nNFS-e MEI\nEmpresas & Negócios\nCNM - Confederação Nacional de Municípios\nABRASF\nSEBRAE\nOpção pelo regime regular de IBS e CBS\nServiços em Destaque\nOpção pelo Simples Nacional\nSolicitar opção pelo Simples Nacional\nAcompanhamento da Opção pelo Simples Nacional\nAcompanhamento da Formalização da Opção pelo Simples Nacional\nCancelamento da Opção pelo Simples Nacional\nSolicitar cancelamento d",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "90e3e1a9aff989ee33fd988d413bb30b03cfa109f006e8b3cadaffb07c4e2bcc",
+   "versao_anterior": "ab584f292accb940dea52b16a3c3e8924b4785ed56972443593620ec6be833a7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-11-14T11:27:22+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "atualizado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -962,6 +972,11 @@
      "em": "2026-11-14T11:27:22+00:00",
      "evento": "alterada",
      "hash": "ab584f292accb940dea52b16a3c3e8924b4785ed56972443593620ec6be833a7"
+    },
+    {
+     "em": "2026-11-28T18:40:11+00:00",
+     "evento": "alterada",
+     "hash": "5b29bd42f0fc363af21916c5694240764f7cafb284b9e90ce2ee0257bbe8f2eb"
     }
    ]
   },
@@ -1086,7 +1101,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1231,7 +1246,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -1631,7 +1646,7 @@
    "versao_anterior": "7550ef0c8faab8e01fab2ccb45bef2ac55cdb47b88c8ad29832e68ff503785a7",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-25T20:22:13+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1666,7 +1681,7 @@
    "versao_anterior": "f9551f80c9b831e8c5f6e2c245da8dcd8b4d608b60c21123fa37c72016c8ec62",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1696,7 +1711,7 @@
    "versao_anterior": "47dedbcd65d2bb4152253d7c29a452d9654f7eb7e67579f3d0d0ffe4c8d94ed8",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1726,7 +1741,7 @@
    "versao_anterior": "f4ab677ad46900ce3ea864774302415150133191e7fff0677e32ffb7c3e40d5f",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1756,7 +1771,7 @@
    "versao_anterior": "20d9c8b64fa16eead4d8ea7eb30a469df966af2b219931405f2176bf4efc3c69",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1786,7 +1801,7 @@
    "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1826,7 +1841,7 @@
    "versao_anterior": "891d70a35860dccc5391acc9e94df623550b7a45e1f8757eff0a339a4258c539",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1856,7 +1871,7 @@
    "versao_anterior": "fb1ce52fe05fb7f3a5ce97d98cc91a0ab7eac57c2bacc3242e528c0d09280a89",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1886,7 +1901,7 @@
    "versao_anterior": "eb7bcd0fd312f0557999789adfb761ce7bcf40dd731a655ded8d83af978314bf",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1916,7 +1931,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -1941,7 +1956,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -1966,7 +1981,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -1991,7 +2006,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2016,7 +2031,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2041,7 +2056,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2066,7 +2081,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2091,7 +2106,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2116,7 +2131,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2141,7 +2156,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-27T19:47:44+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2149,8 +2164,33 @@
      "hash": "7c74aeeffb1aff421caa907a3cf1a835d6b04d7c85188e823729f79338fda89d"
     }
    ]
+  },
+  {
+   "id": "6f4c1ee03d7b",
+   "titulo": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "27/11/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "e63441b0ec84deb8da114ac79461237c0e66a00a0c8564913d1b95aff64f662e",
+   "referencia": "Receita Federal abre consulta pública sobre regulamentação da tributação mínima das altas rendas e da tributação dos lucros e dividendos distribuídos — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamento",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-11-28T18:40:11+00:00",
+   "atualizado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "historico": [
+    {
+     "em": "2026-11-28T18:40:11+00:00",
+     "evento": "identificada",
+     "hash": "e63441b0ec84deb8da114ac79461237c0e66a00a0c8564913d1b95aff64f662e"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-11-27T19:47:44+00:00",
+ "ultima_verificacao": "2026-11-28T18:40:11+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
