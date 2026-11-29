@@ -421,7 +421,7 @@
    "versao_anterior": "82fcffc419cdc51e784f39266ca863f358c1ecaee28dfb15a5f621ce4a9c5aa3",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -476,7 +476,7 @@
    "versao_anterior": "711db59d4c4828ccbce197df8abaceca919ee899c06ad9c5756326b4bf492b6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-25T20:22:13+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1101,7 +1101,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1646,7 +1646,7 @@
    "versao_anterior": "7550ef0c8faab8e01fab2ccb45bef2ac55cdb47b88c8ad29832e68ff503785a7",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
    "atualizado_em": "2026-11-25T20:22:13+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1801,7 +1801,7 @@
    "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1931,7 +1931,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -1956,7 +1956,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-11-29T18:59:05+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2191,6 +2191,6 @@
    ]
   }
  ],
- "ultima_verificacao": "2026-11-28T18:40:11+00:00",
+ "ultima_verificacao": "2026-11-29T18:59:05+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
