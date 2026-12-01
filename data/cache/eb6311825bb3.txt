@@ -37,6 +37,7 @@ Portarias
 Atos Conjuntos
 Relatórios
 Atos Técnicos Conjuntos
+Portarias DIREX
 Transparência
 Portal de Serviços
 Contraste
@@ -45,8 +46,8 @@ Ouvidoria
 Mapa do site
 Área restrita
 Início do conteúdo
-Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios conforme a LC 214/2025
-Texto legal prevê que o condomínio edilício, como regra geral, não é contribuinte do IBS e da CBS. Exigência ocorrerá apenas em situações específicas e será realizada por meio de um processo simplificado
+Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!
+Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD, conforme comunicado do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB)
 CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país
 Evento reuniu autoridades públicas, especialistas, juristas e representantes do setor produtivo, que discutiram caminhos para a construção de um ambiente tributário mais equilibrado, transparente e seguro
 RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e
@@ -85,6 +86,7 @@ Portarias
 Atos Conjuntos
 Relatórios
 Atos Técnicos Conjuntos
+Portarias DIREX
 Transparência
 Portal de Serviços
 Desenvolvido pela PROCERGS
