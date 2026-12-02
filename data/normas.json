@@ -16,7 +16,7 @@
    "versao_anterior": "98902eec791bc9636722c4f7129b16a81128732d0cd99d8786d2e6b7d010cd92",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -71,7 +71,7 @@
    "versao_anterior": "c297ea7c22c58d4174ec0ae403d463d291b4d5a3db70bf1f56f744461c830951",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -109,14 +109,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca",
+   "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "3c2822bd0e7fc7215e2a11a85fff47e2ca2bb447f374a213f22ad3a7c393f7fd",
+   "versao_anterior": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-11-28T18:40:11+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -137,6 +137,11 @@
      "em": "2026-11-28T18:40:11+00:00",
      "evento": "alterada",
      "hash": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca"
+    },
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "alterada",
+     "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367"
     }
    ]
   },
@@ -149,14 +154,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "cbde28800da6914f1fdb733ac10c2a09b55314b1815c462a2f2787fc462577b2",
+   "hash": "ca373a71d9ef83891bea91786df0fbf4ffc15409a6905b8fe06edf230ec65626",
    "referencia": "Programa da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "7d2e6d5ce59847717f3a3382de400f131cd4f01c8993744f05632d6ec8527059",
+   "versao_anterior": "cbde28800da6914f1fdb733ac10c2a09b55314b1815c462a2f2787fc462577b2",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -207,6 +212,11 @@
      "em": "2026-11-27T19:47:44+00:00",
      "evento": "alterada",
      "hash": "cbde28800da6914f1fdb733ac10c2a09b55314b1815c462a2f2787fc462577b2"
+    },
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "alterada",
+     "hash": "ca373a71d9ef83891bea91786df0fbf4ffc15409a6905b8fe06edf230ec65626"
     }
    ]
   },
@@ -226,7 +236,7 @@
    "versao_anterior": "2e8a16fa43455e0178b87d4e9aef24f94f80dbb6ab7a1905c1eca1c9dbb452c7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -271,7 +281,7 @@
    "versao_anterior": "0f8520a646d6648caaafb15a33b01620a37b76a8caefc1fa64a3c5da653286c6",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -316,7 +326,7 @@
    "versao_anterior": "bc0bcb520a7a900b75e22c3d3cb424ab937b04be0bdb77a2e8354a3b41c6c4b6",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -421,7 +431,7 @@
    "versao_anterior": "cd79591ad05cf4ecf320479237cc4d8429f8c314828c636750b03dea61d28113",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-30T23:54:20+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -481,7 +491,7 @@
    "versao_anterior": "e699ebfed233149e7bdd23f46f5dc4994ae97a5e8ef70ff004b425ddf7088daf",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-30T23:54:20+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -626,7 +636,7 @@
    "versao_anterior": "f59a7b23caa9650e6c4212a445845ca00f910d7fe38a111ab1d3f8d4943fc216",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -656,7 +666,7 @@
    "versao_anterior": "1ff38e408fccb8590ccfc5279ffdca251d201bfc44ccd7e85321c30e84d6ba4e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -686,7 +696,7 @@
    "versao_anterior": "87be70e9b8ed15120ce5d1be7173f4c26463dac3390d8a4e43d2df522af351bd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -716,7 +726,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -741,7 +751,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -911,7 +921,7 @@
    "versao_anterior": "de28da96983999f811eb5d92c08b59ec82a98437ac671a2d754d484e294e5a0b",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -971,7 +981,7 @@
    "versao_anterior": "ab584f292accb940dea52b16a3c3e8924b4785ed56972443593620ec6be833a7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-28T18:40:11+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1111,7 +1121,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1256,7 +1266,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -1649,14 +1659,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade-fiscal",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
-   "referencia": "Falha ao obter o conteúdo integral da publicação: RuntimeError",
+   "hash": "d9c9667bb6cd3adf94179161f65f33c3c553635bd0e443109fd29bdb09eb33d9",
+   "referencia": "RFB e CGIBS alinham próximos passos da Reforma Tributária e reforçam compromisso com a conformidade - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nTransparência\nPortal de Serviços\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nInicial\nNotícias\nRFB e CGIBS ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "583be221c4740f1d37522ffee4d6b9940d5c6775d455f9605aa82b8191b3b851",
+   "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-11-19T19:20:40+00:00",
-   "atualizado_em": "2026-11-30T23:54:20+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-19T19:20:40+00:00",
@@ -1677,6 +1687,11 @@
      "em": "2026-11-30T23:54:20+00:00",
      "evento": "alterada",
      "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b"
+    },
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "alterada",
+     "hash": "d9c9667bb6cd3adf94179161f65f33c3c553635bd0e443109fd29bdb09eb33d9"
     }
    ]
   },
@@ -1809,14 +1824,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/rfb-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaques-da-cbs-ibs",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
-   "referencia": "Falha ao obter o conteúdo integral da publicação: RuntimeError",
+   "hash": "ab93500911a2d5797ad0160bb63f5d345de537c87700084e3bde8cdfc2a5e7e5",
+   "referencia": "RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nTransparência\nPortal de Serviços\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nInicial\nNotícias\n",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "cc3fc3f127b0e7d509b74b3f9d33701f1c3075b09814d0e955863ab434e1642c",
+   "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-11-20T18:57:04+00:00",
-   "atualizado_em": "2026-11-30T23:54:20+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-20T18:57:04+00:00",
@@ -1842,6 +1857,11 @@
      "em": "2026-11-30T23:54:20+00:00",
      "evento": "alterada",
      "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b"
+    },
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "alterada",
+     "hash": "ab93500911a2d5797ad0160bb63f5d345de537c87700084e3bde8cdfc2a5e7e5"
     }
    ]
   },
@@ -1976,7 +1996,7 @@
    "versao_anterior": "13473e28b575e4472515d57a57558f38ca6a1ccbf1ca977fae6a62c66c65c434",
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-30T23:54:20+00:00",
-   "verificado_em": "2026-11-30T23:54:20+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2006,7 +2026,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2031,7 +2051,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2056,7 +2076,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2106,7 +2126,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2131,7 +2151,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2156,7 +2176,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2181,7 +2201,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2206,7 +2226,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-28T18:40:11+00:00",
    "atualizado_em": "2026-11-28T18:40:11+00:00",
-   "verificado_em": "2026-11-28T18:40:11+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
    "historico": [
     {
      "em": "2026-11-28T18:40:11+00:00",
@@ -2214,8 +2234,108 @@
      "hash": "e63441b0ec84deb8da114ac79461237c0e66a00a0c8564913d1b95aff64f662e"
     }
    ]
+  },
+  {
+   "id": "c107fe65f004",
+   "titulo": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "01/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "eb67c7a8e3dc89279b6cab5df5b552d6ecf10361127a0ba409b31b7ddcbd06f7",
+   "referencia": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027 — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico S",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-02T08:27:54+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
+   "historico": [
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "identificada",
+     "hash": "eb67c7a8e3dc89279b6cab5df5b552d6ecf10361127a0ba409b31b7ddcbd06f7"
+    }
+   ]
+  },
+  {
+   "id": "f62d97281690",
+   "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "30/11/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "2d0300e7d1c8a8c0dc5d661c7f06b10d9a6ce50fcd855bd51dc2b6f2894b6ec8",
+   "referencia": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econ",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-02T08:27:54+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
+   "historico": [
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "identificada",
+     "hash": "2d0300e7d1c8a8c0dc5d661c7f06b10d9a6ce50fcd855bd51dc2b6f2894b6ec8"
+    }
+   ]
+  },
+  {
+   "id": "3d8e726ee584",
+   "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "30/11/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "c669efc4b904e58cb2d0a37e41f93a657e04c17ca2035ef1c0f57fc0c4f4ff19",
+   "referencia": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento E",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-02T08:27:54+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
+   "historico": [
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "identificada",
+     "hash": "c669efc4b904e58cb2d0a37e41f93a657e04c17ca2035ef1c0f57fc0c4f4ff19"
+    }
+   ]
+  },
+  {
+   "id": "3804281a7964",
+   "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "01/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "fa57ccebd3a74edbc05463ac379d56fb640cf73a78c520b853eecd6bca8c288f",
+   "referencia": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027 — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPag",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-02T08:27:54+00:00",
+   "atualizado_em": "2026-12-02T08:27:54+00:00",
+   "verificado_em": "2026-12-02T08:27:54+00:00",
+   "historico": [
+    {
+     "em": "2026-12-02T08:27:54+00:00",
+     "evento": "identificada",
+     "hash": "fa57ccebd3a74edbc05463ac379d56fb640cf73a78c520b853eecd6bca8c288f"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-11-30T23:54:20+00:00",
+ "ultima_verificacao": "2026-12-02T08:27:54+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
