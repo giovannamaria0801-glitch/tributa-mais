@@ -155,9 +155,17 @@ Schemas XML NF-e - Pacote de Liberação Evento Generico v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Notas Técnicas
-30/10/2026
-Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional
+02/12/2026
+Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional
 Atualizações para o Simples Nacional.
+A versão 1.01 altera exclusivamente a data de implantação em Produção.
+02/12/2026
+Nota Técnica 2026.006 v1.02 - RTC - Vinculação Pagamento
+Vinculação entre NF-e e transação financeira sujeita ao split payment.
+A versão 1.02 altera exclusivamente a data de implantação em Produção.
+02/12/2026
+Nota Técnica 2026.008 v1.02 - Valor Líquido
+A versão 1.02 altera exclusivamente a data de implantação em Produção.
 30/10/2026
 Nota Técnica 2025.002 v1.53 - RTC
 Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC.
@@ -170,6 +178,9 @@ Criação de campos para informar o Valor Líquido do Produto.
 30/10/2026
 Nota Técnica 2026.007 v1.11
 Emissão por Contribuinte sem IE e validações utilizando a Lista Centralizada de Contribuintes da RFB (LCC-RFB) e o Cadastro Centralizado de Contribuintes (CCC).
+30/10/2026
+Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional
+Atualizações para o Simples Nacional.
 26/10/2026
 Nota Técnica 2023.002 v1.02
 Esta versão extingue a possibilidade de utilização da emissão assíncrona para a

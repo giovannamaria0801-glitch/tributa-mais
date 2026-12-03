@@ -287,7 +287,7 @@ Apresentações
 Documentos Técnicos
 eBooks
 Estudos Tributários e Aduaneiros
-Folheteria
+Cartilhas e Folhetos
 Guias e Roteiros
 Manuais
 Materiais Didáticos
@@ -319,6 +319,16 @@ Simples Nacional
 Sinter
 Siscomex
 Sped
+Vice-Presidência Regional da OMA para as Américas e o Caribe
+Sobre
+Vice-Presidência Regional
+Membros
+Oficina Regional de Fortalecimento de Capacidades
+Agenda e eventos
+Documentos e publicações
+Contato
+Galeria
+Notícias da OMA
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z
@@ -420,6 +430,10 @@ Publicado em
 24/03/2022 17h07
 Atualizado em
 28/06/2022 09h33
+Tributação
+MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária
+Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.
+02/12/2026
 Tributação
 Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária
 As mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário.
@@ -536,9 +550,6 @@ Tributação
 Receita Federal edita Norma que dispõe sobre a redução de benefícios tributários
 A redução decorre da Lei Complementar nº 224, de 2025, e deve ser aplicada, para determinados benefícios, a partir de 1º de janeiro de 2026.
 31/12/2025
-Tributação
-Receita Federal disponibiliza versão de testes da CBS para adaptação à Reforma Tributária do Consumo
-26/12/2025
 Leia todas...
 Assuntos
 Catálogo de Serviços
@@ -799,7 +810,7 @@ Apresentações
 Documentos Técnicos
 eBooks
 Estudos Tributários e Aduaneiros
-Folheteria
+Cartilhas e Folhetos
 Guias e Roteiros
 Manuais
 Materiais Didáticos
@@ -831,6 +842,16 @@ Simples Nacional
 Sinter
 Siscomex
 Sped
+Vice-Presidência Regional da OMA para as Américas e o Caribe
+Sobre
+Vice-Presidência Regional
+Membros
+Oficina Regional de Fortalecimento de Capacidades
+Agenda e eventos
+Documentos e publicações
+Contato
+Galeria
+Notícias da OMA
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z

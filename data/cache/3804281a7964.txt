@@ -287,7 +287,7 @@ Apresentações
 Documentos Técnicos
 eBooks
 Estudos Tributários e Aduaneiros
-Folheteria
+Cartilhas e Folhetos
 Guias e Roteiros
 Manuais
 Materiais Didáticos
@@ -319,6 +319,16 @@ Simples Nacional
 Sinter
 Siscomex
 Sped
+Vice-Presidência Regional da OMA para as Américas e o Caribe
+Sobre
+Vice-Presidência Regional
+Membros
+Oficina Regional de Fortalecimento de Capacidades
+Agenda e eventos
+Documentos e publicações
+Contato
+Galeria
+Notícias da OMA
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z
@@ -428,14 +438,16 @@ Compartilhe por WhatsApp
 link para Copiar para área de transferência
 Publicado em
 01/12/2026 17h44
+Atualizado em
+03/12/2026 09h18
 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrializados (IPI) a partir de 1º de janeiro de 2027, em razão da existência de industrialização incentivada na Zona Franca de Manaus (ZFM).
 A Emenda Constitucional nº 132, de 20 de dezembro de 2023, promoveu ampla reformulação da tributação sobre o consumo no Brasil, mediante a criação da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo (IS), além da redução ou extinção gradual de tributos atualmente incidentes sobre o consumo.
 Nesse contexto, o art. 126, inciso III, alínea "a", do Ato das Disposições Constitucionais Transitórias (ADCT), determina que, a partir de 2027, as alíquotas do IPI sejam reduzidas a zero, ressalvados os produtos que possuam industrialização incentivada na Zona Franca de Manaus, observados os critérios estabelecidos em lei complementar.
-A regulamentação da matéria foi realizada pelo art. 454 da Lei Complementar nº 214, de 16 de janeiro de 2026, que definiu os critérios para identificação dos produtos cujas alíquotas poderão ser mantidas, considerando, entre outros requisitos, a existência de industrialização incentivada na Zona Franca de Manaus e a aprovação de projetos técnico-econômicos pelo Conselho de Administração da Suframa (CAS) nos períodos previstos em lei.
+A regulamentação da matéria foi realizada pelo art. 454 da Lei Complementar nº 214, de 16 de janeiro de 2025, que definiu os critérios para identificação dos produtos cujas alíquotas poderão ser mantidas, considerando, entre outros requisitos, a existência de industrialização incentivada na Zona Franca de Manaus e a aprovação de projetos técnico-econômicos pelo Conselho de Administração da Suframa (CAS) nos períodos previstos em lei.
 Com base nas informações disponíveis à Receita Federal, incluindo os dados encaminhados pela Superintendência da Zona Franca de Manaus (Suframa), foram elaboradas listas preliminares dos produtos potencialmente alcançados pela manutenção das alíquotas do IPI. A presente consulta pública tem por finalidade possibilitar que os interessados apresentem informações, documentos e subsídios técnicos que contribuam para o aperfeiçoamento dessas listas antes de sua consolidação e encaminhamento para os procedimentos normativos cabíveis.
 A participação dos interessados é fundamental para assegurar que as listas reflitam adequadamente os produtos que atendem aos requisitos previstos na legislação, contribuindo para a correta implementação do novo sistema tributário sobre o consumo e para a preservação do modelo constitucionalmente assegurado à Zona Franca de Manaus.
 Objeto da Consulta Pública
-A presente consulta pública tem por objeto a divulgação das listas preliminares de produtos cujas alíquotas do Imposto sobre Produtos Industrializados (IPI) serão mantidas a partir de 1º de janeiro de 2027, em observância ao disposto no art. 126, inciso III, alínea "a", do Ato das Disposições Constitucionais Transitórias (ADCT) e no art. 454 da Lei Complementar nº 214, de 16 de janeiro de 2026.
+A presente consulta pública tem por objeto a divulgação das listas preliminares de produtos cujas alíquotas do Imposto sobre Produtos Industrializados (IPI) serão mantidas a partir de 1º de janeiro de 2027, em observância ao disposto no art. 126, inciso III, alínea "a", do Ato das Disposições Constitucionais Transitórias (ADCT) e no art. 454 da Lei Complementar nº 214, de 16 de janeiro de 2025.
 A divulgação das listas possui caráter exclusivamente consultivo e não produz efeitos jurídicos. Seu objetivo é possibilitar que os interessados apresentem informações, documentos e subsídios técnicos que contribuam para o aperfeiçoamento da relação de produtos submetidos à manutenção da tributação pelo IPI.
 As listas foram elaboradas com base nas informações disponíveis à Secretaria Especial da Receita Federal do Brasil, incluindo os dados encaminhados pela Superintendência da Zona Franca de Manaus (Suframa), e poderão ser revistas em decorrência das contribuições recebidas durante o período da consulta. Não foram consideradas, nesta etapa, propostas legislativas em tramitação no Congresso Nacional.
 Estão sendo disponibilizados os seguintes arquivos:
@@ -457,7 +469,7 @@ a descrição do produto correspondente à NCM indicada;
 a indicação expressa da alteração proposta (inclusão, exclusão ou correção);
 a fundamentação técnica da proposta; e
 os elementos de fato e de direito que justifiquem a alteração pretendida.
-No caso de proposta de inclusão de produto nas listas preliminares ou de criação de ex-tarifário relacionado a produto nelas contemplado, deverão ser apresentados, adicionalmente, documentos ou informações que permitam verificar a existência de industrialização incentivada na Zona Franca de Manaus e o atendimento dos requisitos previstos no art. 454 da Lei Complementar nº 214, de 2026.
+No caso de proposta de inclusão de produto nas listas preliminares ou de criação de ex-tarifário relacionado a produto nelas contemplado, deverão ser apresentados, adicionalmente, documentos ou informações que permitam verificar a existência de industrialização incentivada na Zona Franca de Manaus e o atendimento dos requisitos previstos no art. 454 da Lei Complementar nº 214, de 2025.
 No caso de proposta de exclusão de produto ou de ex-tarifário das listas preliminares, ou de alteração de suas descrições, deverão ser apresentados documentos ou informações que indiquem o não atendimento dos requisitos previstos na legislação ou a existência de incorreções nas informações utilizadas para a elaboração das listas.
 Categoria
 Finanças, Impostos e Gestão Pública
@@ -727,7 +739,7 @@ Apresentações
 Documentos Técnicos
 eBooks
 Estudos Tributários e Aduaneiros
-Folheteria
+Cartilhas e Folhetos
 Guias e Roteiros
 Manuais
 Materiais Didáticos
@@ -759,6 +771,16 @@ Simples Nacional
 Sinter
 Siscomex
 Sped
+Vice-Presidência Regional da OMA para as Américas e o Caribe
+Sobre
+Vice-Presidência Regional
+Membros
+Oficina Regional de Fortalecimento de Capacidades
+Agenda e eventos
+Documentos e publicações
+Contato
+Galeria
+Notícias da OMA
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z

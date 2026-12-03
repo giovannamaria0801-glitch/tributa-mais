@@ -46,14 +46,14 @@ Ouvidoria
 Mapa do site
 Área restrita
 Início do conteúdo
-Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE. Confira!
-Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD, conforme comunicado do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e da Secretaria Especial da Receita Federal do Brasil (RFB)
+Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária
+Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé
+Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE
+Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13
+MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma
+Objetivo do Decreto 13.194/26 e da Resolução CGIBS Nº 23 é dar maior clareza operacional às empresas e preparar a implementação dos sistemas que apoiarão as mudanças tributárias do país
 CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país
 Evento reuniu autoridades públicas, especialistas, juristas e representantes do setor produtivo, que discutiram caminhos para a construção de um ambiente tributário mais equilibrado, transparente e seguro
-RFB, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaques da CBS/IBS nos DF-e
-Essa iniciativa, em continuidade à reconhecida parceria mantida entre os órgãos em ações voltadas à reforma, contribuirá significativamente para o fortalecimento da conformidade fiscal
-RFB e CGIBS alinham próximos passos da Reforma Tributária e reforçam compromisso com a conformidade
-Encontro discutiu o aperfeiçoamento da governança da atuação integrada entre a RFB e o CGIBS, buscando assegurar maior coordenação, alinhamento institucional e eficiência na construção dos processos
 Central de Conteúdo
 Materiais sobre o Comitê Gestor do IBS e a implementação do novo imposto.
 Ver mais
