@@ -48,12 +48,12 @@ Mapa do site
 Início do conteúdo
 Programa de conformidade para 2027 reconhece boa-fé do contribuinte na transição da reforma tributária
 Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé
-Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE
-Nova versão relaciona os códigos de tributação às bases de cálculo e cria o evento de ajuste de crédito (D-1122), conforme o Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13
-MF e CGIBS aperfeiçoam regulamentos da CBS e do IBS para ampliar segurança jurídica e facilitar avanço da reforma
-Objetivo do Decreto 13.194/26 e da Resolução CGIBS Nº 23 é dar maior clareza operacional às empresas e preparar a implementação dos sistemas que apoiarão as mudanças tributárias do país
-CGIBS participa do Congresso de Direito Tributário do CODECON/SP e discute impactos da Reforma Tributária no país
-Evento reuniu autoridades públicas, especialistas, juristas e representantes do setor produtivo, que discutiram caminhos para a construção de um ambiente tributário mais equilibrado, transparente e seguro
+RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS
+Prorrogação até 15 de dezembro de 2026 amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime aplicável em 2027. Mais de 5 mil opções já foram registradas.
+Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro
+A partir das 9h, os contribuintes poderão transmitir os eventos relativos ao período de apuração de novembro de 2026, cuja entrega vence em 15 de dezembro. Clique e confira todos os detalhes!
+Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS
+Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal na elaboração de Atos Conjuntos necessários à implementação da Reforma Tributária
 Central de Conteúdo
 Materiais sobre o Comitê Gestor do IBS e a implementação do novo imposto.
 Ver mais

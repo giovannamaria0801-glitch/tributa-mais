@@ -155,6 +155,10 @@ Schemas XML NF-e - Pacote de Liberação Evento Generico v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Notas Técnicas
+04/12/2026
+Nota Técnica 2025.002 v1.60 - RTC
+A Secretaria Especial da Receita Federal do Brasil e o Comitê Gestor do IBS informam que, excepcionalmente, em decorrência da urgência da necessidade de divulgação, foi disponibilizada a versão 1.60 da NT 2026.002-RTC, antes da publicação no Diário Oficial da União do Ato Técnico Conjunto No. 14.
+Essa versão 1.60 da NT 2025.002 está dividida em 3 datas de implementação em produção: a primeira em 14/12/26, a segunda em 22/03/27 e a terceira em 26/04/27. A primeira etapa contempla a inclusão de novos campos no schema, a grande maioria opcionais, e alterações em regras de validação que visam corrigir erros, trazer flexibilizações ou alterações que beneficiam o contribuinte.
 02/12/2026
 Nota Técnica 2026.005 v1.01 - RTC - Simples Nacional
 Atualizações para o Simples Nacional.
