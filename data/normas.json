@@ -16,7 +16,7 @@
    "versao_anterior": "87dc34ac6fb610b99985755b565301981f89d9bfb1fdf0be9e238d4c14571d37",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -69,14 +69,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "0acf436a2786c9f2c58cb5e2282031dcc5fab55dca5a6c169669aa50c9a9c2e7",
+   "hash": "e80cb3957afff72633868c6c3a27e8a0f5ffb92ea2309272c2d62d2254b37c1e",
    "referencia": "Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Federal\nProteção de Dados ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "e9d36bbb27dae7d24033120095bf094c01d94d208ef8e01835f37fb80412c497",
+   "versao_anterior": "0acf436a2786c9f2c58cb5e2282031dcc5fab55dca5a6c169669aa50c9a9c2e7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "atualizado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -107,6 +107,11 @@
      "em": "2026-12-04T19:35:30+00:00",
      "evento": "alterada",
      "hash": "0acf436a2786c9f2c58cb5e2282031dcc5fab55dca5a6c169669aa50c9a9c2e7"
+    },
+    {
+     "em": "2026-12-06T19:01:50+00:00",
+     "evento": "alterada",
+     "hash": "e80cb3957afff72633868c6c3a27e8a0f5ffb92ea2309272c2d62d2254b37c1e"
     }
    ]
   },
@@ -119,14 +124,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367",
+   "hash": "708e3b37f3583e8f69833ca68ec1568b20fb3ca8e48fce20b8c3c76c6d41b472",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "5951594be7b4c9d30a10b59899e589612dea26f35cada34b29b7504ee1f566ca",
+   "versao_anterior": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-02T08:27:54+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "atualizado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -152,6 +157,11 @@
      "em": "2026-12-02T08:27:54+00:00",
      "evento": "alterada",
      "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367"
+    },
+    {
+     "em": "2026-12-06T19:01:50+00:00",
+     "evento": "alterada",
+     "hash": "708e3b37f3583e8f69833ca68ec1568b20fb3ca8e48fce20b8c3c76c6d41b472"
     }
    ]
   },
@@ -171,7 +181,7 @@
    "versao_anterior": "894f98110642315b6cea0a0d248187389959dd65f9f3c12a003f37198e14bfa8",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -261,7 +271,7 @@
    "versao_anterior": "211763bbbcf78c6434dda21dc6837eec83171cfc016b6edec26a15342cd6bf89",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -311,7 +321,7 @@
    "versao_anterior": "12620689e8b20b032b77410e1ab3dd73613e926b96529498c872d18e599f9853",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -361,7 +371,7 @@
    "versao_anterior": "4ab3ac8e0edac14cb280a24ee59437cc988d60981834544a787e4f0d43eb7762",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -471,7 +481,7 @@
    "versao_anterior": "aa9a404467e3fbcf957800df478abed29bc7aacca683f4ce7c36ad98cc812c3a",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -541,7 +551,7 @@
    "versao_anterior": "b454d53ec6e223f5846cf5a2c163a8368172cc3cb8b137e23100e61be950c860",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -691,7 +701,7 @@
    "versao_anterior": "f59a7b23caa9650e6c4212a445845ca00f910d7fe38a111ab1d3f8d4943fc216",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -721,7 +731,7 @@
    "versao_anterior": "1ff38e408fccb8590ccfc5279ffdca251d201bfc44ccd7e85321c30e84d6ba4e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -751,7 +761,7 @@
    "versao_anterior": "87be70e9b8ed15120ce5d1be7173f4c26463dac3390d8a4e43d2df522af351bd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -781,7 +791,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -806,7 +816,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -861,7 +871,7 @@
    "versao_anterior": "ebdd0bfdc989433c528f26c65fee4fa56b6add7b89662d44ac52708cba721e83",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -976,7 +986,7 @@
    "versao_anterior": "e4e1a7af64913e5d52fc224f8946f9ffcbc6c7c8dfc9f49117581bb931e85e5e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1051,7 +1061,7 @@
    "versao_anterior": "5b29bd42f0fc363af21916c5694240764f7cafb284b9e90ce2ee0257bbe8f2eb",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1196,7 +1206,7 @@
    "versao_anterior": "56724ed89f2de0ea882d96ebd84ba46ed5a6ddcd0f7f8c1fd5450250bda51845",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1351,7 +1361,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -2116,7 +2126,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-11-27T19:47:44+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2216,7 +2226,7 @@
    "versao_anterior": "1c8de7714a752e0a51f356949804b86d608494bb250b50ba0e98f718d6f97dfd",
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2246,7 +2256,7 @@
    "versao_anterior": "695095af216586749f7b5dc7fb70e3df5bccac301fcac1419e4fc2ade347b39c",
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2331,7 +2341,7 @@
    "versao_anterior": "e63441b0ec84deb8da114ac79461237c0e66a00a0c8564913d1b95aff64f662e",
    "primeira_vez_em": "2026-11-28T18:40:11+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-11-28T18:40:11+00:00",
@@ -2361,7 +2371,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
    "atualizado_em": "2026-12-02T08:27:54+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2386,7 +2396,7 @@
    "versao_anterior": "2d0300e7d1c8a8c0dc5d661c7f06b10d9a6ce50fcd855bd51dc2b6f2894b6ec8",
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2416,7 +2426,7 @@
    "versao_anterior": "c669efc4b904e58cb2d0a37e41f93a657e04c17ca2035ef1c0f57fc0c4f4ff19",
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2446,7 +2456,7 @@
    "versao_anterior": "fa57ccebd3a74edbc05463ac379d56fb640cf73a78c520b853eecd6bca8c288f",
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2476,7 +2486,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2551,7 +2561,7 @@
    "versao_anterior": "7633816c2df51ee25957174cb26b39241310553312d60e409bfc9091f4d07dd5",
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2581,7 +2591,7 @@
    "versao_anterior": "71279c00a4ed20b929bd8380d4300db58238fc79699b63bdac4d47754b447fa3",
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2611,7 +2621,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2636,7 +2646,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2661,7 +2671,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2686,7 +2696,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-04T19:35:30+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-04T19:35:30+00:00",
@@ -2704,14 +2714,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
-   "referencia": "Falha ao obter o conteúdo integral da publicação: RuntimeError",
+   "hash": "5b67a9e872a7d4e5ff2b615bbe22cc4340d6734f7dd0a378a3f8bc09296ef555",
+   "referencia": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nTransparência\nPortal de Serviços\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nInicial\nNotícias\nPla",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "5b67a9e872a7d4e5ff2b615bbe22cc4340d6734f7dd0a378a3f8bc09296ef555",
+   "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-12-04T19:35:30+00:00",
-   "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "atualizado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-04T19:35:30+00:00",
@@ -2722,6 +2732,11 @@
      "em": "2026-12-05T19:03:41+00:00",
      "evento": "alterada",
      "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b"
+    },
+    {
+     "em": "2026-12-06T19:01:50+00:00",
+     "evento": "alterada",
+     "hash": "5b67a9e872a7d4e5ff2b615bbe22cc4340d6734f7dd0a378a3f8bc09296ef555"
     }
    ]
   },
@@ -2741,7 +2756,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-04T19:35:30+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-04T19:35:30+00:00",
@@ -2766,7 +2781,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2791,7 +2806,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2816,7 +2831,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2841,7 +2856,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-05T19:03:41+00:00",
+   "verificado_em": "2026-12-06T19:01:50+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2851,6 +2866,6 @@
    ]
   }
  ],
- "ultima_verificacao": "2026-12-05T19:03:41+00:00",
+ "ultima_verificacao": "2026-12-06T19:01:50+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
