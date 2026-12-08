@@ -16,7 +16,7 @@
    "versao_anterior": "87dc34ac6fb610b99985755b565301981f89d9bfb1fdf0be9e238d4c14571d37",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -69,14 +69,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "e80cb3957afff72633868c6c3a27e8a0f5ffb92ea2309272c2d62d2254b37c1e",
+   "hash": "e9d36bbb27dae7d24033120095bf094c01d94d208ef8e01835f37fb80412c497",
    "referencia": "Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Federal\nProteção de Dados ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "0acf436a2786c9f2c58cb5e2282031dcc5fab55dca5a6c169669aa50c9a9c2e7",
+   "versao_anterior": "e80cb3957afff72633868c6c3a27e8a0f5ffb92ea2309272c2d62d2254b37c1e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-06T19:01:50+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -112,6 +112,11 @@
      "em": "2026-12-06T19:01:50+00:00",
      "evento": "alterada",
      "hash": "e80cb3957afff72633868c6c3a27e8a0f5ffb92ea2309272c2d62d2254b37c1e"
+    },
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "alterada",
+     "hash": "e9d36bbb27dae7d24033120095bf094c01d94d208ef8e01835f37fb80412c497"
     }
    ]
   },
@@ -124,14 +129,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "708e3b37f3583e8f69833ca68ec1568b20fb3ca8e48fce20b8c3c76c6d41b472",
+   "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367",
+   "versao_anterior": "708e3b37f3583e8f69833ca68ec1568b20fb3ca8e48fce20b8c3c76c6d41b472",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-06T19:01:50+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -162,6 +167,11 @@
      "em": "2026-12-06T19:01:50+00:00",
      "evento": "alterada",
      "hash": "708e3b37f3583e8f69833ca68ec1568b20fb3ca8e48fce20b8c3c76c6d41b472"
+    },
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "alterada",
+     "hash": "6e51541cedd489adf0e0ce1ed41809e943b2c8c5b043a2cf27404c5904e47367"
     }
    ]
   },
@@ -181,7 +191,7 @@
    "versao_anterior": "894f98110642315b6cea0a0d248187389959dd65f9f3c12a003f37198e14bfa8",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -271,7 +281,7 @@
    "versao_anterior": "211763bbbcf78c6434dda21dc6837eec83171cfc016b6edec26a15342cd6bf89",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -321,7 +331,7 @@
    "versao_anterior": "12620689e8b20b032b77410e1ab3dd73613e926b96529498c872d18e599f9853",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -371,7 +381,7 @@
    "versao_anterior": "4ab3ac8e0edac14cb280a24ee59437cc988d60981834544a787e4f0d43eb7762",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -701,7 +711,7 @@
    "versao_anterior": "f59a7b23caa9650e6c4212a445845ca00f910d7fe38a111ab1d3f8d4943fc216",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -731,7 +741,7 @@
    "versao_anterior": "1ff38e408fccb8590ccfc5279ffdca251d201bfc44ccd7e85321c30e84d6ba4e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -761,7 +771,7 @@
    "versao_anterior": "87be70e9b8ed15120ce5d1be7173f4c26463dac3390d8a4e43d2df522af351bd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -791,7 +801,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -816,7 +826,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -871,7 +881,7 @@
    "versao_anterior": "ebdd0bfdc989433c528f26c65fee4fa56b6add7b89662d44ac52708cba721e83",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -979,14 +989,14 @@
    "publicado_em": "24/03/2022",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/tributacao-2",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "edf4ce93e35a9a161d0604199bb65e27b81d3ae049e86136671a3f78697ebd44",
+   "hash": "a24b08fa14139de5ae7092df963e97e3b63840a64bc79117297317b267495200",
    "referencia": "Tributação — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelamentos\nFazer acor",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "e4e1a7af64913e5d52fc224f8946f9ffcbc6c7c8dfc9f49117581bb931e85e5e",
+   "versao_anterior": "edf4ce93e35a9a161d0604199bb65e27b81d3ae049e86136671a3f78697ebd44",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1042,6 +1052,11 @@
      "em": "2026-12-05T19:03:41+00:00",
      "evento": "alterada",
      "hash": "edf4ce93e35a9a161d0604199bb65e27b81d3ae049e86136671a3f78697ebd44"
+    },
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "alterada",
+     "hash": "a24b08fa14139de5ae7092df963e97e3b63840a64bc79117297317b267495200"
     }
    ]
   },
@@ -1061,7 +1076,7 @@
    "versao_anterior": "5b29bd42f0fc363af21916c5694240764f7cafb284b9e90ce2ee0257bbe8f2eb",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1361,7 +1376,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -2226,7 +2241,7 @@
    "versao_anterior": "1c8de7714a752e0a51f356949804b86d608494bb250b50ba0e98f718d6f97dfd",
    "primeira_vez_em": "2026-11-27T19:47:44+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-27T19:47:44+00:00",
@@ -2341,7 +2356,7 @@
    "versao_anterior": "e63441b0ec84deb8da114ac79461237c0e66a00a0c8564913d1b95aff64f662e",
    "primeira_vez_em": "2026-11-28T18:40:11+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-11-28T18:40:11+00:00",
@@ -2371,7 +2386,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
    "atualizado_em": "2026-12-02T08:27:54+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2449,14 +2464,14 @@
    "publicado_em": "01/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "10408dd1b00284ddd663d008437610719e91bb0bf88530bf2ce339ba808e8f59",
+   "hash": "744b76431a0a5b49e23707f55f3ae5eed1853ffa25c22a44d77c47f9ed1be693",
    "referencia": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027 — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPag",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "fa57ccebd3a74edbc05463ac379d56fb640cf73a78c520b853eecd6bca8c288f",
+   "versao_anterior": "10408dd1b00284ddd663d008437610719e91bb0bf88530bf2ce339ba808e8f59",
    "primeira_vez_em": "2026-12-02T08:27:54+00:00",
-   "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-02T08:27:54+00:00",
@@ -2467,6 +2482,11 @@
      "em": "2026-12-03T13:05:48+00:00",
      "evento": "alterada",
      "hash": "10408dd1b00284ddd663d008437610719e91bb0bf88530bf2ce339ba808e8f59"
+    },
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "alterada",
+     "hash": "744b76431a0a5b49e23707f55f3ae5eed1853ffa25c22a44d77c47f9ed1be693"
     }
    ]
   },
@@ -2561,7 +2581,7 @@
    "versao_anterior": "7633816c2df51ee25957174cb26b39241310553312d60e409bfc9091f4d07dd5",
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2591,7 +2611,7 @@
    "versao_anterior": "71279c00a4ed20b929bd8380d4300db58238fc79699b63bdac4d47754b447fa3",
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2621,7 +2641,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2646,7 +2666,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2671,7 +2691,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2756,7 +2776,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-04T19:35:30+00:00",
    "atualizado_em": "2026-12-04T19:35:30+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-04T19:35:30+00:00",
@@ -2781,7 +2801,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2806,7 +2826,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2831,7 +2851,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2856,7 +2876,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-06T19:01:50+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2864,8 +2884,58 @@
      "hash": "a6977c3ca249cb72e5a977f117a273dc7d02d60d3772e2b8eef9714ea4c47657"
     }
    ]
+  },
+  {
+   "id": "ffa5eba4e74f",
+   "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "07/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "7ffab2e47825f5a6b8bad56d5d17db60e09b69e9769895303acc0a3eab12ff2f",
+   "referencia": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico Sustentá",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-08T00:18:29+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
+   "historico": [
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "identificada",
+     "hash": "7ffab2e47825f5a6b8bad56d5d17db60e09b69e9769895303acc0a3eab12ff2f"
+    }
+   ]
+  },
+  {
+   "id": "6fcc3e8f8ac9",
+   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "07/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "3ca9d77560ae1a1ad42031dcd9cbd09296d2da00ee0b6bb7ef3bc7fcc7135ac2",
+   "referencia": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-08T00:18:29+00:00",
+   "atualizado_em": "2026-12-08T00:18:29+00:00",
+   "verificado_em": "2026-12-08T00:18:29+00:00",
+   "historico": [
+    {
+     "em": "2026-12-08T00:18:29+00:00",
+     "evento": "identificada",
+     "hash": "3ca9d77560ae1a1ad42031dcd9cbd09296d2da00ee0b6bb7ef3bc7fcc7135ac2"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-12-06T19:01:50+00:00",
+ "ultima_verificacao": "2026-12-08T00:18:29+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }

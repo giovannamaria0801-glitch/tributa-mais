@@ -439,7 +439,7 @@ link para Copiar para área de transferência
 Publicado em
 01/12/2026 17h44
 Atualizado em
-03/12/2026 09h18
+07/12/2026 16h49
 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrializados (IPI) a partir de 1º de janeiro de 2027, em razão da existência de industrialização incentivada na Zona Franca de Manaus (ZFM).
 A Emenda Constitucional nº 132, de 20 de dezembro de 2023, promoveu ampla reformulação da tributação sobre o consumo no Brasil, mediante a criação da Contribuição sobre Bens e Serviços (CBS), do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo (IS), além da redução ou extinção gradual de tributos atualmente incidentes sobre o consumo.
 Nesse contexto, o art. 126, inciso III, alínea "a", do Ato das Disposições Constitucionais Transitórias (ADCT), determina que, a partir de 2027, as alíquotas do IPI sejam reduzidas a zero, ressalvados os produtos que possuam industrialização incentivada na Zona Franca de Manaus, observados os critérios estabelecidos em lei complementar.
@@ -462,7 +462,7 @@ Claudia Lucia Pimentel Martins da Silva
 Rodrigo Augusto Verly de Oliveira
 Daniel Teixeira Prates
 Como responder
-As contribuições deverão ser encaminhadas por meio do formulário disponibilizado pela Receita Federal aqui, preferencialmente em arquivo PDF, no período de 1º/12/2026 a 9/12/2026.
+As contribuições deverão ser encaminhadas para o endereço eletrônico cotin.df.cosit@rfb.gov.br preferencialmente em arquivo PDF, no período de 1º/12/2026 a 9/12/2026.
 As manifestações que proponham a inclusão ou a exclusão de produtos das listas preliminares deverão conter, no mínimo:
 a indicação da classificação fiscal (código NCM) do produto objeto da sugestão;
 a descrição do produto correspondente à NCM indicada;

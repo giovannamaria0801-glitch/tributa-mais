@@ -209,6 +209,13 @@ Prata
 Ouro
 Você precisa ter uma conta nível Prata ou Ouro para acessar este serviço.
 Dúvidas sobre o nível da conta? Saiba mais
+SERVIÇOS RECOMENDADOS PARA VOCÊ
+Escolher Regime de Apuração de IBS e CBS
+Consultar Classificação pelo Receita Sintonia
+Entregar DIRBI
+Informar e-BEF
+Receita Soluciona
+Simular Inscrição Alfanumérica do CNPJ
 Ouvidoria
 Denúncia
 Denúncia
@@ -230,8 +237,8 @@ Avaliação indisponível no momento
 Erro
 Erro ao gravar motivo da avaliação.
 As informações desta página foram úteis para você?
-26%
-74%
+25%
+75%
 Média dos últimos 12 meses.
 Não é o serviço que eu estava procurando
 Não encontrei as informações que preciso
