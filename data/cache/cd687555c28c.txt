@@ -38,6 +38,7 @@ Atos Conjuntos
 Relatórios
 Atos Técnicos Conjuntos
 Portarias DIREX
+Portarias Conjuntas
 Transparência
 Portal de Serviços
 Contraste
@@ -104,6 +105,7 @@ Atos Conjuntos
 Relatórios
 Atos Técnicos Conjuntos
 Portarias DIREX
+Portarias Conjuntas
 Transparência
 Portal de Serviços
 Desenvolvido pela PROCERGS

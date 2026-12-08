@@ -33,6 +33,10 @@ Este documento é parte integrante do Manual de Orientação do Contribuinte (MO
 Manual de Orientação do Contribuinte - versão 7.00
 Este documento tem por objetivo a definição das especificações e critérios técnicos necessários para a integração entre os Portais das Secretarias de Fazendas dos Estados e os sistemas de informações das empresas emissoras de Nota Fiscal Eletrônica - NF-e e de Nota Fiscal do Consumidor Eletrônica – NFC-e.
 Schemas
+07/12/2026
+Pacote de schemas nº 010i v1.02 (NT 2025.002 v1.60 e NT 2026.011 v1.00)
+Esquema XML NF-e/NFC-e - Pacote de Liberação nº 010i v1.02
+(NT 2025.002 v1.60 - RTC e NT 2026.011 - Eventos RTC)
 23/07/2026
 Evento 211110 - NT 2025.002 v1.40
 Schema do Evento 211110 (Solicitação de Apropriação de crédito presumido) - NT 2025.002 v1.40
@@ -155,6 +159,9 @@ Schemas XML NF-e - Pacote de Liberação Evento Generico v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Notas Técnicas
+07/12/2026
+Nota Técnica 2026.011 v1.00 - Eventos RTC
+Divulga os Eventos da Reforma Tributária do Consumo para NF-e/NFC-e.
 04/12/2026
 Nota Técnica 2025.002 v1.60 - RTC
 A Secretaria Especial da Receita Federal do Brasil e o Comitê Gestor do IBS informam que, excepcionalmente, em decorrência da urgência da necessidade de divulgação, foi disponibilizada a versão 1.60 da NT 2026.002-RTC, antes da publicação no Diário Oficial da União do Ato Técnico Conjunto No. 14.
@@ -171,6 +178,9 @@ A versão 1.02 altera exclusivamente a data de implantação em Produção.
 Nota Técnica 2026.008 v1.02 - Valor Líquido
 A versão 1.02 altera exclusivamente a data de implantação em Produção.
 30/10/2026
+Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional
+Atualizações para o Simples Nacional.
+30/10/2026
 Nota Técnica 2025.002 v1.53 - RTC
 Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC.
 30/10/2026
@@ -182,9 +192,6 @@ Criação de campos para informar o Valor Líquido do Produto.
 30/10/2026
 Nota Técnica 2026.007 v1.11
 Emissão por Contribuinte sem IE e validações utilizando a Lista Centralizada de Contribuintes da RFB (LCC-RFB) e o Cadastro Centralizado de Contribuintes (CCC).
-30/10/2026
-Nota Técnica 2026.005 v1.00 - RTC - Simples Nacional
-Atualizações para o Simples Nacional.
 26/10/2026
 Nota Técnica 2023.002 v1.02
 Esta versão extingue a possibilidade de utilização da emissão assíncrona para a
