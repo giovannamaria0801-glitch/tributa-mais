@@ -159,6 +159,9 @@ Schemas XML NF-e - Pacote de Liberação Evento Generico v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Schemas XML NF-e - Pacote de Liberação Evento Manifesta Destinatário v1.01
 Notas Técnicas
+09/12/2026
+Nota Técnica 2025.002 v1.61 - RTC
+Ajustes em Regras de Validação.
 07/12/2026
 Nota Técnica 2026.011 v1.00 - Eventos RTC
 Divulga os Eventos da Reforma Tributária do Consumo para NF-e/NFC-e.
