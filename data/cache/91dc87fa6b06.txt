@@ -41,6 +41,7 @@ Portarias DIREX
 Portarias Conjuntas
 Transparência
 Portal de Serviços
+Contratações
 Contraste
 Contraste
 Ouvidoria
@@ -96,6 +97,7 @@ Portarias DIREX
 Portarias Conjuntas
 Transparência
 Portal de Serviços
+Contratações
 Desenvolvido pela PROCERGS
 Termos de Uso
 CGIBS - Comitê Gestor do IBS
