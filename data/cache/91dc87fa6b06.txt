@@ -42,6 +42,8 @@ Portarias Conjuntas
 Transparência
 Portal de Serviços
 Contratações
+Plano de Contratações Anual
+Editais de Credenciamento
 Contraste
 Contraste
 Ouvidoria
@@ -98,6 +100,8 @@ Portarias Conjuntas
 Transparência
 Portal de Serviços
 Contratações
+Plano de Contratações Anual
+Editais de Credenciamento
 Desenvolvido pela PROCERGS
 Termos de Uso
 CGIBS - Comitê Gestor do IBS
