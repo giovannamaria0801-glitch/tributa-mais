@@ -16,7 +16,7 @@
    "versao_anterior": "87dc34ac6fb610b99985755b565301981f89d9bfb1fdf0be9e238d4c14571d37",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -69,14 +69,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
+   "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
    "referencia": "Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Federal\nProteção de Dados ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
+   "versao_anterior": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "atualizado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -137,6 +137,11 @@
      "em": "2026-12-13T02:33:34+00:00",
      "evento": "alterada",
      "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae"
+    },
+    {
+     "em": "2026-12-14T02:19:37+00:00",
+     "evento": "alterada",
+     "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07"
     }
    ]
   },
@@ -156,7 +161,7 @@
    "versao_anterior": "25b274afe726550b84256f60f24a105297aa1cf36a7828d50c30c9a26ff8c938",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -221,7 +226,7 @@
    "versao_anterior": "4055f036f1ea6f10ce1be77ef07a77585a541ab9c7408f31ecadc82d71a6417e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -316,7 +321,7 @@
    "versao_anterior": "211763bbbcf78c6434dda21dc6837eec83171cfc016b6edec26a15342cd6bf89",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -366,7 +371,7 @@
    "versao_anterior": "12620689e8b20b032b77410e1ab3dd73613e926b96529498c872d18e599f9853",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -416,7 +421,7 @@
    "versao_anterior": "4ab3ac8e0edac14cb280a24ee59437cc988d60981834544a787e4f0d43eb7762",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-03T13:05:48+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -526,7 +531,7 @@
    "versao_anterior": "638abf2c281ffa8214c893fe509ce723a67cfb8c06b4efa3dc6196314da7331b",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -616,7 +621,7 @@
    "versao_anterior": "3837f971b0b4a302ffd1ff516932dae6dc9a07a43c6433749be52e875d325e2c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -781,7 +786,7 @@
    "versao_anterior": "f59a7b23caa9650e6c4212a445845ca00f910d7fe38a111ab1d3f8d4943fc216",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -811,7 +816,7 @@
    "versao_anterior": "1ff38e408fccb8590ccfc5279ffdca251d201bfc44ccd7e85321c30e84d6ba4e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -841,7 +846,7 @@
    "versao_anterior": "87be70e9b8ed15120ce5d1be7173f4c26463dac3390d8a4e43d2df522af351bd",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -871,7 +876,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -896,7 +901,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -951,7 +956,7 @@
    "versao_anterior": "ebdd0bfdc989433c528f26c65fee4fa56b6add7b89662d44ac52708cba721e83",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1066,7 +1071,7 @@
    "versao_anterior": "edf4ce93e35a9a161d0604199bb65e27b81d3ae049e86136671a3f78697ebd44",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-08T00:18:29+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1146,7 +1151,7 @@
    "versao_anterior": "29a55abb212ddfbd942c4b3c0c22ba9e4e4a8b2b54c54b56956bff6d40f9207c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1301,7 +1306,7 @@
    "versao_anterior": "30ef34e4bde5b09222220aafcbd82ff3eba7a30015b4fe7f0132f74ca6468116",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-10T01:16:20+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1466,7 +1471,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-11-12T11:48:44+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -2596,7 +2601,7 @@
    "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-12-03T13:05:48+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-03T13:05:48+00:00",
@@ -2814,14 +2819,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "2b0f7174e3a30f141fb6d726d6db15d3a4ba61912a62d3a954b564ebc6aa67b9",
-   "referencia": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvi",
+   "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
+   "referencia": "Falha ao obter o conteúdo integral da publicação: RuntimeError",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "dcea9c38e6dfca761cd5775d1c2cc4780553d03abdb5c093950e2b94475d3e6e",
+   "versao_anterior": "2b0f7174e3a30f141fb6d726d6db15d3a4ba61912a62d3a954b564ebc6aa67b9",
    "primeira_vez_em": "2026-12-04T19:35:30+00:00",
-   "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "atualizado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-04T19:35:30+00:00",
@@ -2847,6 +2852,11 @@
      "em": "2026-12-12T03:56:27+00:00",
      "evento": "alterada",
      "hash": "2b0f7174e3a30f141fb6d726d6db15d3a4ba61912a62d3a954b564ebc6aa67b9"
+    },
+    {
+     "em": "2026-12-14T02:19:37+00:00",
+     "evento": "alterada",
+     "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b"
     }
    ]
   },
@@ -2931,7 +2941,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2956,7 +2966,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -2981,7 +2991,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -3006,7 +3016,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-05T19:03:41+00:00",
    "atualizado_em": "2026-12-05T19:03:41+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-05T19:03:41+00:00",
@@ -3031,7 +3041,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T00:18:29+00:00",
    "atualizado_em": "2026-12-08T00:18:29+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T00:18:29+00:00",
@@ -3056,7 +3066,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T00:18:29+00:00",
    "atualizado_em": "2026-12-08T00:18:29+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T00:18:29+00:00",
@@ -3106,7 +3116,7 @@
    "versao_anterior": "6376839deb03675ef6c73cf4db871699f89c26f7c504bd505e53d0cd23331811",
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-10T01:16:20+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3136,7 +3146,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-08T22:12:00+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3161,7 +3171,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-08T22:12:00+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3186,7 +3196,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-08T22:12:00+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3211,7 +3221,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-08T22:12:00+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3236,7 +3246,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-08T22:12:00+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3261,7 +3271,7 @@
    "versao_anterior": "e512d9b5d7c800fb60da3840323f6a1f173736276b164d80035a707bb72bf647",
    "primeira_vez_em": "2026-12-10T01:16:20+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-10T01:16:20+00:00",
@@ -3296,7 +3306,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-11T04:07:37+00:00",
    "atualizado_em": "2026-12-11T04:07:37+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-11T04:07:37+00:00",
@@ -3321,7 +3331,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3346,7 +3356,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3371,7 +3381,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3396,7 +3406,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-13T02:33:34+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-13T02:33:34+00:00",
+   "verificado_em": "2026-12-14T02:19:37+00:00",
    "historico": [
     {
      "em": "2026-12-13T02:33:34+00:00",
@@ -3406,6 +3416,6 @@
    ]
   }
  ],
- "ultima_verificacao": "2026-12-13T02:33:34+00:00",
+ "ultima_verificacao": "2026-12-14T02:19:37+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
