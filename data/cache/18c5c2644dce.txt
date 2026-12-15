@@ -284,7 +284,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos
@@ -447,15 +447,15 @@ Crédito Integral e Pagamentos mais Seguros
 Seu navegador de internet esta sem suporte a JavaScript, por esse motivo alguns funcionalidades do site podem não estar acessíveis.
 Mais vídeos
 Notícias da Reforma Tributária
-Liberadas novas APIs para Apuração de CBS
-Serviços
-11/12/2026 16h27
-Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção
-Serviços
-11/12/2026 16h21
-Ambiente de produção (Beta) da DeRE passa a receber os eventos mensais nesta sexta-feira (04/12)
-Serviços
-04/12/2026 18h01
+Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS
+Tributação
+14/12/2026 12h28
+Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)
+Tributação
+14/12/2026 10h41
+Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos
+Tributação
+14/12/2026 08h34
 Mais notícias da Reforma Tributária…
 Dados, normas e materiais
 Painel da Reforma Tributária do Consumo
@@ -728,7 +728,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos

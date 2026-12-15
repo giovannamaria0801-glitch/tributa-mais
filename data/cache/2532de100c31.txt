@@ -284,7 +284,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos
@@ -429,7 +429,7 @@ Info
 Notícias
 Serviços
 Liberadas novas APIs para Apuração de CBS
-Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas.
+Soluções para consulta de dados e emissão de DARF relativas à apuração de CBS já podem ser acessadas.
 Compartilhe:
 Compartilhe por Facebook
 Compartilhe por Twitter
@@ -438,6 +438,8 @@ Compartilhe por WhatsApp
 link para Copiar para área de transferência
 Publicado em
 11/12/2026 16h27
+Atualizado em
+14/12/2026 14h31
 A Receita Federal liberou o acesso às novas APIs da apuração assistida da Contribuição de Bens e Serviços (CBS).
 As soluções de interoperabilidade estão disponíveis para interação com dados dos ambientes de produção restrita e produção beta para:
 Consultar débitos
@@ -713,7 +715,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos

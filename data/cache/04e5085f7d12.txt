@@ -284,7 +284,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos
@@ -431,6 +431,21 @@ Publicado em
 Atualizado em
 28/06/2022 09h33
 Tributação
+Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS
+Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.
+14/12/2026
+Tributação
+Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)
+Orientações operacionais para implementação da devolução personalizada da Contribuição
+sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços
+de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento
+sanitário, gás canalizado e telecomunicações.
+14/12/2026
+Tributação
+Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos
+Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.
+14/12/2026
+Tributação
 Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL
 Nova versão da publicação incorpora novos esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.
 07/12/2026
@@ -537,18 +552,6 @@ Tributação
 Operação Caixa Rápido: Receita Federal orienta contribuintes sobre uso indevido de créditos de PIS/Pasep e Cofins
 Ação identifica inconsistências em créditos com estimativa de glosa da ordem de R$ 10 bilhões.
 15/04/2026
-Tributação
-Receita Federal atinge marca de 9 milhões de declarações de IRPF recebidas
-Percentual de declarações retidas em malha vem diminuindo à medida em que fontes pagadoras efetuam retificações.
-08/04/2026
-Tributação
-Receita Federal recebe mais de cinco milhões de declarações do Imposto de Renda
-Mais de 60% dos contribuintes optaram por utilizar declaração pré-preenchida.
-30/03/2026
-Tributação
-Receita Federal recebe mais de um milhão de declarações no primeiro dia de entrega do Imposto de Renda
-Mais da metade dos contribuintes optaram por utilizar declaração pré-preenchida.
-23/03/2026
 Leia todas...
 Assuntos
 Catálogo de Serviços
@@ -806,7 +809,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos

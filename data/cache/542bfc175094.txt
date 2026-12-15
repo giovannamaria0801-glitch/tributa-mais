@@ -284,7 +284,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos
@@ -800,7 +800,7 @@ Validador de arquivos
 Publicações
 Acordos de Cooperação
 Apresentações
-Documentos Técnicos
+Documentos
 eBooks
 Estudos Tributários e Aduaneiros
 Cartilhas e Folhetos
