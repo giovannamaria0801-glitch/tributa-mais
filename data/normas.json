@@ -16,7 +16,7 @@
    "versao_anterior": "6ed75c187187eb0056fe36f29fb1638baee5ad359e5478326aa78de17b8277b6",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -74,14 +74,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
+   "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
    "referencia": "Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Federal\nProteção de Dados ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
+   "versao_anterior": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -152,6 +152,11 @@
      "em": "2026-12-15T08:16:31+00:00",
      "evento": "alterada",
      "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae"
+    },
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "alterada",
+     "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07"
     }
    ]
   },
@@ -164,14 +169,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "25b274afe726550b84256f60f24a105297aa1cf36a7828d50c30c9a26ff8c938",
+   "hash": "457ef8ec5f08ff544f487b596a62b0972af4f5ae46f2b9b9f475f0bc9298e4b7",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "17d3f03090ed8b023be827705406561310d5a047268892aef1e3c0a72e1bd3ce",
+   "versao_anterior": "25b274afe726550b84256f60f24a105297aa1cf36a7828d50c30c9a26ff8c938",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -222,6 +227,11 @@
      "em": "2026-12-15T08:16:31+00:00",
      "evento": "alterada",
      "hash": "25b274afe726550b84256f60f24a105297aa1cf36a7828d50c30c9a26ff8c938"
+    },
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "alterada",
+     "hash": "457ef8ec5f08ff544f487b596a62b0972af4f5ae46f2b9b9f475f0bc9298e4b7"
     }
    ]
   },
@@ -234,14 +244,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "ba28d1a72e80c8f3ecb3f80cc1063f9bdab9a31b5ecb4f6db02972b73ec30d3c",
+   "hash": "bf23269d74c6e03edce879cec548dc61124fe327adc741d5f027f08b29f641f5",
    "referencia": "Programa da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "b4a2d38e79793bcecbb5ce904af4f8712ae9154484daaad403af959b25daca47",
+   "versao_anterior": "ba28d1a72e80c8f3ecb3f80cc1063f9bdab9a31b5ecb4f6db02972b73ec30d3c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -322,6 +332,11 @@
      "em": "2026-12-15T08:16:31+00:00",
      "evento": "alterada",
      "hash": "ba28d1a72e80c8f3ecb3f80cc1063f9bdab9a31b5ecb4f6db02972b73ec30d3c"
+    },
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "alterada",
+     "hash": "bf23269d74c6e03edce879cec548dc61124fe327adc741d5f027f08b29f641f5"
     }
    ]
   },
@@ -341,7 +356,7 @@
    "versao_anterior": "158a63bafbceab568a503c1db46b3a66effd8ee1cf510937976f7dc537fae9a0",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -396,7 +411,7 @@
    "versao_anterior": "7ab813ed42a6e34021f642426adec887eafac4059cb0759d20193dea72d555ca",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -451,7 +466,7 @@
    "versao_anterior": "61af37923fec5c9a385ad86cd53f3a7e1c625a19e040cf291ba6743a7d7da73a",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -559,14 +574,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "8420159d9ab074f43fd75000b6471c9a7173f5abdbadb235a807e18b24794f3a",
-   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nPrograma de conformidade para 2027 reconhece",
+   "hash": "a0e0e5461b85e3b2ae8aa2c2b81f2db9782bda32403f7ba119f9cf7999ddcac5",
+   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nReceita Federal e Comitê Gestor do IBS conso",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "638abf2c281ffa8214c893fe509ce723a67cfb8c06b4efa3dc6196314da7331b",
+   "versao_anterior": "8420159d9ab074f43fd75000b6471c9a7173f5abdbadb235a807e18b24794f3a",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-14T02:19:37+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -637,6 +652,11 @@
      "em": "2026-12-12T03:56:27+00:00",
      "evento": "alterada",
      "hash": "8420159d9ab074f43fd75000b6471c9a7173f5abdbadb235a807e18b24794f3a"
+    },
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "alterada",
+     "hash": "a0e0e5461b85e3b2ae8aa2c2b81f2db9782bda32403f7ba119f9cf7999ddcac5"
     }
    ]
   },
@@ -656,7 +676,7 @@
    "versao_anterior": "3837f971b0b4a302ffd1ff516932dae6dc9a07a43c6433749be52e875d325e2c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -821,7 +841,7 @@
    "versao_anterior": "e8745bfa391a4920697ebdef5911930f2af5784930cfd7a81440ff289a5a689e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -856,7 +876,7 @@
    "versao_anterior": "c30335858d56f8060c5dd6ffef8b5e6aa58f80a076542d06d4f185024a6b1c80",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -891,7 +911,7 @@
    "versao_anterior": "796ab97e7598fde924f97a07be2118dbffa27d05e76f2987f5b0ffa098292a6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -926,7 +946,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -951,7 +971,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1006,7 +1026,7 @@
    "versao_anterior": "1fcf03dcfe1135526a8f40e13aaf511491452eb4ab5bb00db6d00395faf636b7",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1126,7 +1146,7 @@
    "versao_anterior": "a24b08fa14139de5ae7092df963e97e3b63840a64bc79117297317b267495200",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1211,7 +1231,7 @@
    "versao_anterior": "29a55abb212ddfbd942c4b3c0c22ba9e4e4a8b2b54c54b56956bff6d40f9207c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1366,7 +1386,7 @@
    "versao_anterior": "30ef34e4bde5b09222220aafcbd82ff3eba7a30015b4fe7f0132f74ca6468116",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-10T01:16:20+00:00",
-   "verificado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1531,7 +1551,7 @@
    "versao_anterior": "1fcf03dcfe1135526a8f40e13aaf511491452eb4ab5bb00db6d00395faf636b7",
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -3191,7 +3211,7 @@
    "versao_anterior": "0da8d1b61347bec5b5b4452a3b46ad1f067f934b852cb0ec781c795f3b17a48c",
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3226,7 +3246,7 @@
    "versao_anterior": "fdba38c226730246670c84a41aa886c22cf967349d0e3a2bfd617e8e674ab9b4",
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3256,7 +3276,7 @@
    "versao_anterior": "5944cbaa1b020d54172185557a2276f3927203d9ebe7cd52f4acdb0706561a7b",
    "primeira_vez_em": "2026-12-08T22:12:00+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-08T22:12:00+00:00",
@@ -3376,7 +3396,7 @@
    "versao_anterior": "e512d9b5d7c800fb60da3840323f6a1f173736276b164d80035a707bb72bf647",
    "primeira_vez_em": "2026-12-10T01:16:20+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-10T01:16:20+00:00",
@@ -3411,7 +3431,7 @@
    "versao_anterior": "987110215dc71e660db6813f45270fa3ecd58eba7b49b99da7670442b8df9172",
    "primeira_vez_em": "2026-12-11T04:07:37+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-11T04:07:37+00:00",
@@ -3441,7 +3461,7 @@
    "versao_anterior": "77396617c8d410cb67c1cf42de5cb1af5a2e414701200eb3cf010185efb62753",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3471,7 +3491,7 @@
    "versao_anterior": "d3dd8fb5e07c040dccda98383301a833a4e89c2bc2b531847978f0a5d0829c64",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3501,7 +3521,7 @@
    "versao_anterior": "f2c99e7aa3a8664c7d9c2bb080c4654f201345b3a26a3103d61ae39ce99590d4",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3531,7 +3551,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-13T02:33:34+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-14T02:19:37+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-13T02:33:34+00:00",
@@ -3556,7 +3576,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3581,7 +3601,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3599,19 +3619,24 @@
    "publicado_em": "14/12/2026",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
    "fonte_id": "mf-noticias-rtc",
-   "hash": "0049c2ed3581df9813a85e55837ddd48d473bede1ec4ef8ec6d1e4fd01766ec8",
+   "hash": "4312086e28e4797e0243548c5057c9cab7bd527eb0ce7b45bc32b67f37eca00c",
    "referencia": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico Sus",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "0049c2ed3581df9813a85e55837ddd48d473bede1ec4ef8ec6d1e4fd01766ec8",
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
-   "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
      "evento": "identificada",
      "hash": "0049c2ed3581df9813a85e55837ddd48d473bede1ec4ef8ec6d1e4fd01766ec8"
+    },
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "alterada",
+     "hash": "4312086e28e4797e0243548c5057c9cab7bd527eb0ce7b45bc32b67f37eca00c"
     }
    ]
   },
@@ -3631,7 +3656,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3656,7 +3681,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3681,7 +3706,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-15T08:16:31+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3689,8 +3714,108 @@
      "hash": "661b4716a6aa562e5641132034b5e76337519406b4ad2ff17b9f711e6ab0f1cd"
     }
    ]
+  },
+  {
+   "id": "4c3a6439b471",
+   "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+   "tipo": "Comunicado institucional (não equivale a norma)",
+   "orgao": "Comitê Gestor do IBS",
+   "numero": "não identificado no texto",
+   "publicado_em": null,
+   "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "fonte_id": "cgibs-noticias-rtc",
+   "hash": "79a0e710b91beddd52da53516f3cfe9e5c3adb93cadb15d25482eeac19e10a96",
+   "referencia": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nC",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-16T04:55:51+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
+   "historico": [
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "identificada",
+     "hash": "79a0e710b91beddd52da53516f3cfe9e5c3adb93cadb15d25482eeac19e10a96"
+    }
+   ]
+  },
+  {
+   "id": "24551b1835d5",
+   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "15/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "46d4bb71715c6da397aed2cfe54d6fd06271e9cfd201260fac9afc1173a645ef",
+   "referencia": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12) — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nD",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-16T04:55:51+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
+   "historico": [
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "identificada",
+     "hash": "46d4bb71715c6da397aed2cfe54d6fd06271e9cfd201260fac9afc1173a645ef"
+    }
+   ]
+  },
+  {
+   "id": "78c493fcc837",
+   "titulo": "Receita Federal divulga documentação da nova API do Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS-D)",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "15/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-programa-gerador-do-documento-de-arrecadacao-do-simples-nacional-pgdas-d",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "0c782a3dc8ae56c915756b82c663e18c71d282fb46a5ebcb919c8fbf6bcecbc2",
+   "referencia": "Receita Federal divulga documentação da nova API do Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS-D) — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o ",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-16T04:55:51+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
+   "historico": [
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "identificada",
+     "hash": "0c782a3dc8ae56c915756b82c663e18c71d282fb46a5ebcb919c8fbf6bcecbc2"
+    }
+   ]
+  },
+  {
+   "id": "bb870513b1da",
+   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "15/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "0895a0b52253841fff3ddef336bb40efe61bf6f9b924b0c00a5324939138ccf6",
+   "referencia": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendênc",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-16T04:55:51+00:00",
+   "atualizado_em": "2026-12-16T04:55:51+00:00",
+   "verificado_em": "2026-12-16T04:55:51+00:00",
+   "historico": [
+    {
+     "em": "2026-12-16T04:55:51+00:00",
+     "evento": "identificada",
+     "hash": "0895a0b52253841fff3ddef336bb40efe61bf6f9b924b0c00a5324939138ccf6"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-12-15T08:16:31+00:00",
+ "ultima_verificacao": "2026-12-16T04:55:51+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
