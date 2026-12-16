@@ -202,6 +202,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
@@ -303,7 +304,7 @@ Concurso Público
 Sinter
 TV Receita Federal
 É golpe?
-Histórias de Trabalho - Depoimentos
+Histórias de Trabalho
 Portais Relacionados
 Empresas e Negócios
 ENAT
@@ -438,6 +439,8 @@ Compartilhe por WhatsApp
 link para Copiar para área de transferência
 Publicado em
 15/12/2026 16h07
+Atualizado em
+16/12/2026 14h19
 A Receita Federal alerta que termina no próximo domingo, 20 de dezembro de 2026, o prazo para cancelamento das solicitações de opção pelo Simples Nacional para o ano-calendário de 2027 e da opção pelo regime regular de apuração e recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) para o primeiro semestre de 2027, modalidade conhecida como Simples Nacional Híbrido.
 As duas opções são independentes. A primeira define se a empresa estará no Simples Nacional em 2027. A segunda vale para empresas do Simples que decidiram apurar e recolher o IBS e a CBS fora do Documento de Arrecadação do Simples Nacional (DAS) a partir de 1º de janeiro de 2027.
 Neste último caso, o cancelamento não implica a exclusão do Simples Nacional. A empresa optante pelo Simples Nacional passará a recolher o IBS e a CBS juntamente com os demais tributos abrangidos pelo regime, por meio do Documento de Arrecadação do Simples Nacional (DAS), na modalidade conhecida como Simples Nacional Puro.
@@ -450,6 +453,7 @@ Já a opção pelo Simples Nacional pode ser cancelada no Portal do Simples Naci
 Os prazos estão na Resolução CGSN nº 194, publicada em 28 de setembro.
 Categoria
 Outros Serviços
+Tags: RTC
 Compartilhe:
 Compartilhe por Facebook
 Compartilhe por Twitter
@@ -630,6 +634,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
@@ -731,7 +736,7 @@ Concurso Público
 Sinter
 TV Receita Federal
 É golpe?
-Histórias de Trabalho - Depoimentos
+Histórias de Trabalho
 Portais Relacionados
 Empresas e Negócios
 ENAT

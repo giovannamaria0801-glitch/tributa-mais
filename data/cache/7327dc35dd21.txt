@@ -202,6 +202,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
@@ -303,7 +304,7 @@ Concurso Público
 Sinter
 TV Receita Federal
 É golpe?
-Histórias de Trabalho - Depoimentos
+Histórias de Trabalho
 Portais Relacionados
 Empresas e Negócios
 ENAT
@@ -619,6 +620,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
@@ -720,7 +722,7 @@ Concurso Público
 Sinter
 TV Receita Federal
 É golpe?
-Histórias de Trabalho - Depoimentos
+Histórias de Trabalho
 Portais Relacionados
 Empresas e Negócios
 ENAT
