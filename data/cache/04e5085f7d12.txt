@@ -202,7 +202,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
-Concursos
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
@@ -728,7 +728,7 @@ Licitações
 Anexos
 Chamamentos Públicos
 Servidores
-Concursos
+Concursos Públicos
 Serviço de Informação ao Cidadão (SIC)
 Relatórios
 Autoridade de Monitoramento
