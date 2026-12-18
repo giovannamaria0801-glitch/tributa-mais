@@ -9,14 +9,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "820f6f97f890f6cfc84002cb75d8d4eb3d8ff301b02cd1cfb986ea7a23c21bbb",
+   "hash": "80d5a84ac60a06c0d33c1ffe4cea7278e5a622ff3b96f9040518ebf52bb47231",
    "referencia": "• Reforma Tributária — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelamentos\n",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "ec3c6d8047f1a0c654ff4d99bb5d70ca9c1bebb9bb274f36d966f6920f35d636",
+   "versao_anterior": "820f6f97f890f6cfc84002cb75d8d4eb3d8ff301b02cd1cfb986ea7a23c21bbb",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -67,6 +67,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "820f6f97f890f6cfc84002cb75d8d4eb3d8ff301b02cd1cfb986ea7a23c21bbb"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "80d5a84ac60a06c0d33c1ffe4cea7278e5a622ff3b96f9040518ebf52bb47231"
     }
    ]
   },
@@ -86,7 +91,7 @@
    "versao_anterior": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-16T04:55:51+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -174,14 +179,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "4e68effce76ca23c3e7289704287641e65d5c8d8b393418701bb078e95a6589b",
+   "hash": "ff840669bfcc81f273edce7581e209217ad76a649f55b5473b929ba3b2e535ba",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "457ef8ec5f08ff544f487b596a62b0972af4f5ae46f2b9b9f475f0bc9298e4b7",
+   "versao_anterior": "fb0a02dc5540580dabcbc8a05919749ae5adf70d78251e806c3ac58beba16524",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -242,6 +247,16 @@
      "em": "2026-12-17T17:03:22+00:00",
      "evento": "alterada",
      "hash": "4e68effce76ca23c3e7289704287641e65d5c8d8b393418701bb078e95a6589b"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "fb0a02dc5540580dabcbc8a05919749ae5adf70d78251e806c3ac58beba16524"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "ff840669bfcc81f273edce7581e209217ad76a649f55b5473b929ba3b2e535ba"
     }
    ]
   },
@@ -254,14 +269,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "e498d363de99ab65b57fe82bf2e6be142f5f8ef19ba53f6616b7baa93b718ddf",
+   "hash": "0b2fedbdf0413702e16331304105dfd902ac04e6dcbcae1248f4247ac4724e00",
    "referencia": "Programa da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "bf23269d74c6e03edce879cec548dc61124fe327adc741d5f027f08b29f641f5",
+   "versao_anterior": "e498d363de99ab65b57fe82bf2e6be142f5f8ef19ba53f6616b7baa93b718ddf",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -352,6 +367,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "e498d363de99ab65b57fe82bf2e6be142f5f8ef19ba53f6616b7baa93b718ddf"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "0b2fedbdf0413702e16331304105dfd902ac04e6dcbcae1248f4247ac4724e00"
     }
    ]
   },
@@ -364,14 +384,14 @@
    "publicado_em": "14/10/2024",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/convenios-e-transferencias",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "6141f0db24507c4f10436512f5fd75d233368b5ca864fab16a9dce36d46f3de4",
+   "hash": "68666994ddb5be70483fc672de97e1f23cc1dde5d3c1e8ba3d9c3feca05b37cb",
    "referencia": "Convênios e Transferências — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelam",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "c48c621f3ba9a370ca7fc6099a8af1dcaa8352fdb8d3590ab85cffafd17b4074",
+   "versao_anterior": "6141f0db24507c4f10436512f5fd75d233368b5ca864fab16a9dce36d46f3de4",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -412,6 +432,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "6141f0db24507c4f10436512f5fd75d233368b5ca864fab16a9dce36d46f3de4"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "68666994ddb5be70483fc672de97e1f23cc1dde5d3c1e8ba3d9c3feca05b37cb"
     }
    ]
   },
@@ -424,14 +449,14 @@
    "publicado_em": "24/06/2025",
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/piloto-da-reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "c297be2f33e2138963e98b1fffeb570bf9178ac8847dceed5e93ba1120d69aac",
+   "hash": "784191331634da099ee1cba277edc0f9d9cf7b8682cc1db883db7712608c66ff",
    "referencia": "Piloto da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsu",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "8fb849d2a43553ecf0bcec462afae2c15ecbd95914af345e021971298e203ca4",
+   "versao_anterior": "c297be2f33e2138963e98b1fffeb570bf9178ac8847dceed5e93ba1120d69aac",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -472,6 +497,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "c297be2f33e2138963e98b1fffeb570bf9178ac8847dceed5e93ba1120d69aac"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "784191331634da099ee1cba277edc0f9d9cf7b8682cc1db883db7712608c66ff"
     }
    ]
   },
@@ -484,14 +514,14 @@
    "publicado_em": "16/06/2025",
    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/formularios/reforma-tributaria",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "c609eaf7fec3750908532d57c7173183b8350a3142654d923d6a431e0af44ad1",
+   "hash": "06f5051b253758998c427eff65bf0df6707926e27ff695d8b043b4e931e2d7e8",
    "referencia": "Reforma Tributária — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelamentos\nFa",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "7c5a50706806ee8cf672b180f4972b4ed9c97d41ebf1bd3f6d782f54eb735e5f",
+   "versao_anterior": "c609eaf7fec3750908532d57c7173183b8350a3142654d923d6a431e0af44ad1",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -542,6 +572,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "c609eaf7fec3750908532d57c7173183b8350a3142654d923d6a431e0af44ad1"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "06f5051b253758998c427eff65bf0df6707926e27ff695d8b043b4e931e2d7e8"
     }
    ]
   },
@@ -611,7 +646,7 @@
    "versao_anterior": "a0e0e5461b85e3b2ae8aa2c2b81f2db9782bda32403f7ba119f9cf7999ddcac5",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -711,7 +746,7 @@
    "versao_anterior": "3837f971b0b4a302ffd1ff516932dae6dc9a07a43c6433749be52e875d325e2c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -876,7 +911,7 @@
    "versao_anterior": "e8745bfa391a4920697ebdef5911930f2af5784930cfd7a81440ff289a5a689e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -911,7 +946,7 @@
    "versao_anterior": "c30335858d56f8060c5dd6ffef8b5e6aa58f80a076542d06d4f185024a6b1c80",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -946,7 +981,7 @@
    "versao_anterior": "796ab97e7598fde924f97a07be2118dbffa27d05e76f2987f5b0ffa098292a6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -981,7 +1016,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1006,7 +1041,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1174,14 +1209,14 @@
    "publicado_em": "24/03/2022",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/tributacao-2",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "24741dda240808fa8567956954066de918dac2bad214e0c797287f73a2669f9b",
+   "hash": "c964a34312c126d40fe72d752ebb6b4eaed607786d53cf172e2cd5e18dea7e0d",
    "referencia": "Tributação — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelamentos\nFazer acor",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "2e252c79405a4e3607c4e398eac62db2f30130d35bf7501756d2bee231abb433",
+   "versao_anterior": "24741dda240808fa8567956954066de918dac2bad214e0c797287f73a2669f9b",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1257,6 +1292,11 @@
      "em": "2026-12-17T17:03:22+00:00",
      "evento": "alterada",
      "hash": "24741dda240808fa8567956954066de918dac2bad214e0c797287f73a2669f9b"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "c964a34312c126d40fe72d752ebb6b4eaed607786d53cf172e2cd5e18dea7e0d"
     }
    ]
   },
@@ -1269,14 +1309,14 @@
    "publicado_em": null,
    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "034de1cd56ba9735fd5e17c2d6c599b25174b7a8f908742b81fc00f3c5c40974",
+   "hash": "40c1b001d2a3b6a6ce93eea32b0b809a20921237e8b6d1a176165a311869e395",
    "referencia": "Simples Nacional\nSimples Nacional\nTexto da pesquisa\nServiços Públicos\nConsulta Optantes\nPGMEI - Programa Gerador do DAS para o MEI\nDASN SIMEI - Declaração Anual para o MEI\nServiços com Controle de Acesso\nSimples Nacional\nSimei\nEntes Federados\nPortal dos Entes Federados\nConvênios\nNotícias\nConteúdo de Apoio\nManuais\nLegislação\nEstatísticas\nAgenda\nCanais de Atendimento\nPerguntas Frequentes\nFale Conosco\nOuvidoria\nNFS-e MEI\nEmpresas & Negócios\nCNM - Confederação Nacional de Municípios\nABRASF\nSEBRAE\nOpção pelo regime regular de IBS e CBS\nServiços em Destaque\nOpção pelo Simples Nacional\nSolicitar opção pelo Simples Nacional\nAcompanhamento da Opção pelo Simples Nacional\nAcompanhamento da Formalização da Opção pelo Simples Nacional\nCancelamento da Opção pelo Simples Nacional\nSolicitar cancelamento d",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "de5cb63e7c1006342e895742f9d3b86ef9cb6314409c083ac24b199afd3fa7ec",
+   "versao_anterior": "034de1cd56ba9735fd5e17c2d6c599b25174b7a8f908742b81fc00f3c5c40974",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1312,6 +1352,11 @@
      "em": "2026-12-17T17:03:22+00:00",
      "evento": "alterada",
      "hash": "034de1cd56ba9735fd5e17c2d6c599b25174b7a8f908742b81fc00f3c5c40974"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "40c1b001d2a3b6a6ce93eea32b0b809a20921237e8b6d1a176165a311869e395"
     }
    ]
   },
@@ -1436,7 +1481,7 @@
    "versao_anterior": "30ef34e4bde5b09222220aafcbd82ff3eba7a30015b4fe7f0132f74ca6468116",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-10T01:16:20+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1601,7 +1646,7 @@
    "versao_anterior": "1fcf03dcfe1135526a8f40e13aaf511491452eb4ab5bb00db6d00395faf636b7",
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -3511,7 +3556,7 @@
    "versao_anterior": "679d676fd23b18786dab1f9ecd1d57fe4178df17f8754dae06a9ea614d5cbfed",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3539,14 +3584,14 @@
    "publicado_em": "11/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "ccf21b89ae3523e722746fe777322fd24d9c6e9852156ca8b3afed36a403d5d7",
+   "hash": "3c7a1cc1852221def94d271215bba15a8ae5448786cfc5cf25413dd39ba824d2",
    "referencia": "Liberadas novas APIs para Apuração de CBS — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "58eab4d0d3b919f178ecbf7d070f719b5c7e1af2628a2f361637079a4557e2f6",
+   "versao_anterior": "ccf21b89ae3523e722746fe777322fd24d9c6e9852156ca8b3afed36a403d5d7",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3562,6 +3607,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "ccf21b89ae3523e722746fe777322fd24d9c6e9852156ca8b3afed36a403d5d7"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "3c7a1cc1852221def94d271215bba15a8ae5448786cfc5cf25413dd39ba824d2"
     }
    ]
   },
@@ -3574,14 +3624,14 @@
    "publicado_em": "11/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "98f51106f3a46ea79526036f6c286570e2212e41ea761276d27bd659f533f3c3",
+   "hash": "80a27695486a6aa7e700ac1d1ace64a359d2892aca12616811bb3c64d9f5fd4d",
    "referencia": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pe",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "59c41f27df6dbeac336a5f68e92fa9868662e465fc186bae35d19dc24e55842e",
+   "versao_anterior": "98f51106f3a46ea79526036f6c286570e2212e41ea761276d27bd659f533f3c3",
    "primeira_vez_em": "2026-12-12T03:56:27+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-12T03:56:27+00:00",
@@ -3597,6 +3647,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "98f51106f3a46ea79526036f6c286570e2212e41ea761276d27bd659f533f3c3"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "80a27695486a6aa7e700ac1d1ace64a359d2892aca12616811bb3c64d9f5fd4d"
     }
    ]
   },
@@ -3616,7 +3671,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-13T02:33:34+00:00",
    "atualizado_em": "2026-12-13T02:33:34+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-13T02:33:34+00:00",
@@ -3641,7 +3696,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3666,7 +3721,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3691,7 +3746,7 @@
    "versao_anterior": "0049c2ed3581df9813a85e55837ddd48d473bede1ec4ef8ec6d1e4fd01766ec8",
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
    "atualizado_em": "2026-12-16T04:55:51+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3714,14 +3769,14 @@
    "publicado_em": "14/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "b2511bf0582d4066ee7bc65004d8e40d439a126a3cc0e971b4cb9d4d38c5de71",
+   "hash": "38b97881246df96fa0e475cf88eef13f68fd5124519bb393e60c167d1ec34d72",
    "referencia": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívi",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "a035579140b1379c771d5b8c781b6f9874a40fa50046b973267f9db45d07c35a",
+   "versao_anterior": "b2511bf0582d4066ee7bc65004d8e40d439a126a3cc0e971b4cb9d4d38c5de71",
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3732,6 +3787,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "b2511bf0582d4066ee7bc65004d8e40d439a126a3cc0e971b4cb9d4d38c5de71"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "38b97881246df96fa0e475cf88eef13f68fd5124519bb393e60c167d1ec34d72"
     }
    ]
   },
@@ -3744,14 +3804,14 @@
    "publicado_em": "14/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "c461108617afb2e33e57e148b4c6a56028bdc17165b057f9a6c1451df9ff217a",
+   "hash": "e03f8f2040c4081d79472e47682125bd26efc49b7a974b66b93d64c374322780",
    "referencia": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS) — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsulta",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "edc24e32754b02e0d692576caca4f69b94ead880f6fae4ba243d416c21d7d7da",
+   "versao_anterior": "c461108617afb2e33e57e148b4c6a56028bdc17165b057f9a6c1451df9ff217a",
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3762,6 +3822,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "c461108617afb2e33e57e148b4c6a56028bdc17165b057f9a6c1451df9ff217a"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "e03f8f2040c4081d79472e47682125bd26efc49b7a974b66b93d64c374322780"
     }
    ]
   },
@@ -3774,14 +3839,14 @@
    "publicado_em": "14/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "816e3de2e6a149c1b5ec8ad4b6386608adb2c83935f1a71f5460ee1a558de2a3",
+   "hash": "a978b61354a4a4f8adc7c97b1f89fb542f9f16d1e11127ff82bee27211baa8f1",
    "referencia": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPag",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "661b4716a6aa562e5641132034b5e76337519406b4ad2ff17b9f711e6ab0f1cd",
+   "versao_anterior": "816e3de2e6a149c1b5ec8ad4b6386608adb2c83935f1a71f5460ee1a558de2a3",
    "primeira_vez_em": "2026-12-15T08:16:31+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-15T08:16:31+00:00",
@@ -3792,6 +3857,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "816e3de2e6a149c1b5ec8ad4b6386608adb2c83935f1a71f5460ee1a558de2a3"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "a978b61354a4a4f8adc7c97b1f89fb542f9f16d1e11127ff82bee27211baa8f1"
     }
    ]
   },
@@ -3804,14 +3874,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
-   "referencia": "Falha ao obter o conteúdo integral da publicação: RuntimeError",
+   "hash": "79a0e710b91beddd52da53516f3cfe9e5c3adb93cadb15d25482eeac19e10a96",
+   "referencia": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nC",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "79a0e710b91beddd52da53516f3cfe9e5c3adb93cadb15d25482eeac19e10a96",
+   "versao_anterior": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b",
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
-   "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -3822,6 +3892,11 @@
      "em": "2026-12-17T17:03:22+00:00",
      "evento": "alterada",
      "hash": "2b2eccddbf8fa4cbeb64cebfebe1b0b5b25273c860303eb0fefbf60b9934798b"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "79a0e710b91beddd52da53516f3cfe9e5c3adb93cadb15d25482eeac19e10a96"
     }
    ]
   },
@@ -3841,7 +3916,7 @@
    "versao_anterior": "46d4bb71715c6da397aed2cfe54d6fd06271e9cfd201260fac9afc1173a645ef",
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
    "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -3871,7 +3946,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
    "atualizado_em": "2026-12-16T04:55:51+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -3889,14 +3964,14 @@
    "publicado_em": "15/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "476db9f13713cd779968a87107d93eccb0c1a03304bfcdae12cb9a0eed839d00",
+   "hash": "aaf0a8d5d380bfc1ecca55c5831231f11d83c2d4ef9bc19cec203a5ce5c6366f",
    "referencia": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendênc",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "0895a0b52253841fff3ddef336bb40efe61bf6f9b924b0c00a5324939138ccf6",
+   "versao_anterior": "476db9f13713cd779968a87107d93eccb0c1a03304bfcdae12cb9a0eed839d00",
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -3907,6 +3982,11 @@
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "alterada",
      "hash": "476db9f13713cd779968a87107d93eccb0c1a03304bfcdae12cb9a0eed839d00"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "aaf0a8d5d380bfc1ecca55c5831231f11d83c2d4ef9bc19cec203a5ce5c6366f"
     }
    ]
   },
@@ -3926,7 +4006,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -3951,7 +4031,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -3976,7 +4056,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -3994,19 +4074,24 @@
    "publicado_em": "16/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "cf984dae101cacf6a2e3d72bb1f1015e19d6c5a31230e5075f76cfebf8be031d",
+   "hash": "8d0e4bbde578fa3ce116e04c316a6a984b11c23022b4dc48103e2caf01261535",
    "referencia": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAl",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "cf984dae101cacf6a2e3d72bb1f1015e19d6c5a31230e5075f76cfebf8be031d",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "identificada",
      "hash": "cf984dae101cacf6a2e3d72bb1f1015e19d6c5a31230e5075f76cfebf8be031d"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "8d0e4bbde578fa3ce116e04c316a6a984b11c23022b4dc48103e2caf01261535"
     }
    ]
   },
@@ -4019,19 +4104,24 @@
    "publicado_em": "16/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "8f336fc30f3d2cd542962ba48964351c32b66670145f22345cc4a0531a3acc72",
+   "hash": "fa96df092762fed8241af37f30990cd3b27ee4d0633dad41a9a3c3c996f2fffb",
    "referencia": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsult",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "8f336fc30f3d2cd542962ba48964351c32b66670145f22345cc4a0531a3acc72",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "identificada",
      "hash": "8f336fc30f3d2cd542962ba48964351c32b66670145f22345cc4a0531a3acc72"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "fa96df092762fed8241af37f30990cd3b27ee4d0633dad41a9a3c3c996f2fffb"
     }
    ]
   },
@@ -4044,19 +4134,24 @@
    "publicado_em": "16/12/2026",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "0bf30abfdac882af920b1879a5e69b6bcbb647b6acd0328b8de1a3907ad3dd1d",
+   "hash": "fb2e934623f62b0d2824109553ae1b0fc732c3e0a6caaee0ea9c9c4670f775e5",
    "referencia": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAltera",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "0bf30abfdac882af920b1879a5e69b6bcbb647b6acd0328b8de1a3907ad3dd1d",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
-   "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "atualizado_em": "2026-12-18T16:36:42+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
      "evento": "identificada",
      "hash": "0bf30abfdac882af920b1879a5e69b6bcbb647b6acd0328b8de1a3907ad3dd1d"
+    },
+    {
+     "em": "2026-12-18T16:36:42+00:00",
+     "evento": "alterada",
+     "hash": "fb2e934623f62b0d2824109553ae1b0fc732c3e0a6caaee0ea9c9c4670f775e5"
     }
    ]
   },
@@ -4076,7 +4171,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-17T17:03:22+00:00",
    "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-17T17:03:22+00:00",
+   "verificado_em": "2026-12-18T16:36:42+00:00",
    "historico": [
     {
      "em": "2026-12-17T17:03:22+00:00",
@@ -4086,6 +4181,6 @@
    ]
   }
  ],
- "ultima_verificacao": "2026-12-17T17:03:22+00:00",
+ "ultima_verificacao": "2026-12-18T16:36:42+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }

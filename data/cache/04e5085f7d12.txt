@@ -330,6 +330,8 @@ Documentos e publicações
 Contato
 Galeria
 Notícias da OMA
+teste
+Galeria
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z
@@ -431,6 +433,10 @@ Publicado em
 24/03/2022 17h07
 Atualizado em
 28/06/2022 09h33
+Tributação
+Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas
+Produtores rurais pessoas físicas já inscritos no CNPJ e enquadrados como contribuintes obrigatórios do IBS e da CBS não precisam atualizar seus dados cadastrais em razão das novas funcionalidades.
+17/12/2026
 Tributação
 Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS
 Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.
@@ -549,10 +555,6 @@ Tributação
 Receita Federal já recebeu mais de 15 milhões de declarações do Imposto de Renda 2026
 Prazo termina no dia 29 de maio.
 23/04/2026
-Tributação
-Operação Caixa Rápido: Receita Federal orienta contribuintes sobre uso indevido de créditos de PIS/Pasep e Cofins
-Ação identifica inconsistências em créditos com estimativa de glosa da ordem de R$ 10 bilhões.
-15/04/2026
 Leia todas...
 Assuntos
 Catálogo de Serviços
@@ -856,6 +858,8 @@ Documentos e publicações
 Contato
 Galeria
 Notícias da OMA
+teste
+Galeria
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z

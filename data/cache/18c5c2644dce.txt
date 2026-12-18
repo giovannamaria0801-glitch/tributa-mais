@@ -330,6 +330,8 @@ Documentos e publicações
 Contato
 Galeria
 Notícias da OMA
+teste
+Galeria
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z
@@ -448,15 +450,15 @@ Crédito Integral e Pagamentos mais Seguros
 Seu navegador de internet esta sem suporte a JavaScript, por esse motivo alguns funcionalidades do site podem não estar acessíveis.
 Mais vídeos
 Notícias da Reforma Tributária
+Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas
+Tributação
+17/12/2026 18h43
 Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro
 Serviços
 16/12/2026 16h08
 Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível
 Serviços
 16/12/2026 14h49
-Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027
-Arrecadação e Cobrança
-16/12/2026 09h47
 Mais notícias da Reforma Tributária…
 Dados, normas e materiais
 Painel da Reforma Tributária do Consumo
@@ -775,6 +777,8 @@ Documentos e publicações
 Contato
 Galeria
 Notícias da OMA
+teste
+Galeria
 Serviços
 Catálogo de Serviços da Receita Federal
 Serviços de A a Z
