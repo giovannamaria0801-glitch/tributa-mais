@@ -119,6 +119,8 @@ Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços
 Emitir Nota Fiscal de Serviço Eletrônica (NFS-e)
 Consultar Nota Fiscal de Serviço Eletrônica (NFS-e)
 Escolher Regime de Apuração de IBS e CBS
+Utilizar créditos de PIS/Pasep e Cofins para compensar a CBS
+Apresentar Manifestação Técnica de Conformidade sobre IBS e CBS na Receita Federal
 • Serviços para Conveniados e Parceiros
 Estados e Municípios
 Rede Arrecadadora
@@ -566,6 +568,8 @@ Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços
 Emitir Nota Fiscal de Serviço Eletrônica (NFS-e)
 Consultar Nota Fiscal de Serviço Eletrônica (NFS-e)
 Escolher Regime de Apuração de IBS e CBS
+Utilizar créditos de PIS/Pasep e Cofins para compensar a CBS
+Apresentar Manifestação Técnica de Conformidade sobre IBS e CBS na Receita Federal
 • Serviços para Conveniados e Parceiros
 Estados e Municípios
 Rede Arrecadadora
