@@ -217,6 +217,29 @@ Informações sobre as condições de acessibilidade, sinalização, limpeza e c
 O usuário do serviço público, conforme estabelecido pela Lei nº 13.460/2017, tem direito a atendimento presencial, quando necessário, em instalações salubres, seguras, sinalizadas, acessíveis e adequadas ao serviço e ao atendimento.
 Informação sobre quem tem direito a tratamento prioritário
 Têm direito a atendimento prioritário as pessoas com deficiência, pessoas com transtorno do espectro autista, os idosos com idade igual ou superior a 60 anos, as gestantes, as lactantes, as pessoas com crianças de colo, os obesos, pessoas com mobilidade reduzida e doadores de sangue, conforme estabelecido pela Lei nº 10.048/2000.
+Lei Geral de Proteção de Dados Pessoais - LGPD
+Dados pessoais tratados por este Serviço
+Nome
+CPF
+Dados pessoais sensíveis tratados por este Serviço de acordo com a Lei 13709/2018, art. 5º, II
+Não é realizado tratamento de dados pessoais sensíveis.
+Este serviço não trata dados pessoais de crianças ou adolescentes.
+Prazo de retenção para dados pessoais
+Dados pessoais mantidos armazenados durante a existência da política pública
+Hipótese de tratamento de dados pessoais adotada (Lei 13709/2018)
+Cumprimento de obrigação legal ou regulatória pelo controlador
+Atender aos interesses legítimos do controlador ou de terceiro
+Finalidade do tratamento
+Permitir ao contribuinte o cumprimento de suas obrigações tributárias
+Previsão legal do tratamento
+Decreto nº 12.955/2026
+Art. 378 da Lei Complementar nº 214/2025; arts. 56-A a 56-F da IN RFB nº 2.055/2021, incluídos pela IN RFB nº 2.355/2026.
+Dados pessoais compartilhados com outras instituições
+Não é realizado compartilhamento de dados.
+País(es) e instituição(ões) que recebem transferência(s) internacional de dados pessoais e/ou dados pessoais sensíveis
+Não é realizada transferência internacional de dados pessoais e dados pessoais sensíveis.
+Link da política de privacidade/termo de uso do serviço
+https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/lgpd/termo-de-uso
 Login Integrado
 Utilize a sua conta GOV.BR para acessar este serviço.
 Ainda não tem uma conta? Saiba mais

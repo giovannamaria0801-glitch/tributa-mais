@@ -223,10 +223,12 @@ Prazo de retenção para dados pessoais
 Dados pessoais mantidos armazenados durante a existência da política pública
 Hipótese de tratamento de dados pessoais adotada (Lei 13709/2018)
 Cumprimento de obrigação legal ou regulatória pelo controlador
+Atender aos interesses legítimos do controlador ou de terceiro
 Finalidade do tratamento
-Registrar opção ou renuncia ao regime regular de tributação do IBS e da CBS
+Permitir ao contribuinte o cumprimento de suas obrigações tributárias
 Previsão legal do tratamento
 Decreto nº 12.955/2026
+Art. 378 da Lei Complementar nº 214/2025; arts. 56-A a 56-F da IN RFB nº 2.055/2021, incluídos pela IN RFB nº 2.355/2026.
 Dados pessoais compartilhados com outras instituições
 Não é realizado compartilhamento de dados.
 País(es) e instituição(ões) que recebem transferência(s) internacional de dados pessoais e/ou dados pessoais sensíveis
@@ -240,6 +242,13 @@ Prata
 Ouro
 Você precisa ter uma conta nível Prata ou Ouro para acessar este serviço.
 Dúvidas sobre o nível da conta? Saiba mais
+SERVIÇOS RECOMENDADOS PARA VOCÊ
+Aderir ao Piloto da CBS
+Informar e-BEF
+Entregar ECF
+Consultar editais e ADEs
+Aderir à Transação Tributária Individual Simplificada
+Entregar EFD ICMS/IPI
 Ouvidoria
 Denúncia
 Denúncia
