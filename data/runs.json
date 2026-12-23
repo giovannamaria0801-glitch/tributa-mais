@@ -2212,5 +2212,59 @@
   "alterados": 2,
   "fim": "2026-12-22T17:51:52+00:00",
   "ia": false
+ },
+ {
+  "inicio": "2026-12-23T17:43:07+00:00",
+  "fontes": [
+   {
+    "id": "planalto-ec132",
+    "ok": false,
+    "erro": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm: Remote end closed connection without response"
+   },
+   {
+    "id": "planalto-lc214",
+    "ok": false,
+    "erro": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm: Remote end closed connection without response"
+   },
+   {
+    "id": "planalto-lc227",
+    "ok": false,
+    "erro": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm: Remote end closed connection without response"
+   },
+   {
+    "id": "rfb-legislacao-rtc",
+    "ok": true,
+    "itens": 9
+   },
+   {
+    "id": "rfb-atos-conjuntos",
+    "ok": true,
+    "itens": 0
+   },
+   {
+    "id": "cgibs-noticias-rtc",
+    "ok": true,
+    "itens": 5
+   },
+   {
+    "id": "mf-noticias-rtc",
+    "ok": true,
+    "itens": 18
+   },
+   {
+    "id": "rfb-noticias-rtc",
+    "ok": true,
+    "itens": 14
+   },
+   {
+    "id": "svrs-documentos-nfe",
+    "ok": true,
+    "itens": 1
+   }
+  ],
+  "novos": 1,
+  "alterados": 2,
+  "fim": "2026-12-23T17:45:30+00:00",
+  "ia": false
  }
 ]
