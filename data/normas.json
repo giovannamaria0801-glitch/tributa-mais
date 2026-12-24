@@ -16,7 +16,7 @@
    "versao_anterior": "3652e0825c13846c3910376ae6ef2176f5854afdba233d57a7a3b23e091aca31",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -94,14 +94,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
+   "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
    "referencia": "Aderir ao Piloto da Reforma Tributária da Contribuição sobre Bens e Serviços\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Federal\nProteção de Dados ",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07",
+   "versao_anterior": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-23T17:43:07+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -192,6 +192,11 @@
      "em": "2026-12-23T17:43:07+00:00",
      "evento": "alterada",
      "hash": "1ac98da6eb92dad828272e81cc4e0c5d140c366585daabf6acdbfc18897681ae"
+    },
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "alterada",
+     "hash": "0ea1fceb737450fb9acf0802abcaf8ad7895879bad63ce64f3e1c95f93881d07"
     }
    ]
   },
@@ -204,14 +209,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "82fc7ebe3f32bafe31eb732784b538b457551799908332f9157d8339199281bc",
+   "hash": "1e70dbede7afa67d49c3fecf271d01c50fb49ee00e3cd188a950b1a40c51ce11",
    "referencia": "Escolher Regime de Apuração de Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS)\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nServiços e Informações do Brasil\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nServiços\nBuscar serviços por\nCategorias\nÓrgãos\nEstados\nServiços por público alvo\nCidadãos\nEmpresas\nÓrgãos e Entidades Públicas\nDemais segmentos (ONGs, organizações sociais, etc)\nServidor Público\nTemas em Destaque\nOrçamento Nacional\nRedes de Atendimento da Administração Pública Fede",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "7d2976b121d9ed8d675437d9ec9f93cd77dcb2407aae672d5b7107c08fe613f7",
+   "versao_anterior": "82fc7ebe3f32bafe31eb732784b538b457551799908332f9157d8339199281bc",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-22T17:50:02+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -302,6 +307,11 @@
      "em": "2026-12-22T17:50:02+00:00",
      "evento": "alterada",
      "hash": "82fc7ebe3f32bafe31eb732784b538b457551799908332f9157d8339199281bc"
+    },
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "alterada",
+     "hash": "1e70dbede7afa67d49c3fecf271d01c50fb49ee00e3cd188a950b1a40c51ce11"
     }
    ]
   },
@@ -314,14 +324,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "cdaca5ab33bee99aa198ac9d7d704c085997c991b6f70afff32692f8fee9ba7c",
+   "hash": "97053ca7fc4c3ae70ed1569aa024f36151a5fda7509af75d84bd83eaf584d607",
    "referencia": "Programa da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "6051bc6f666e7eeba870eef6fa1e9497caeb77d914a38ee54358c8722f1174b3",
+   "versao_anterior": "cdaca5ab33bee99aa198ac9d7d704c085997c991b6f70afff32692f8fee9ba7c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -427,6 +437,11 @@
      "em": "2026-12-21T20:02:53+00:00",
      "evento": "alterada",
      "hash": "cdaca5ab33bee99aa198ac9d7d704c085997c991b6f70afff32692f8fee9ba7c"
+    },
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "alterada",
+     "hash": "97053ca7fc4c3ae70ed1569aa024f36151a5fda7509af75d84bd83eaf584d607"
     }
    ]
   },
@@ -446,7 +461,7 @@
    "versao_anterior": "727533a8676a94342a54c0c14d7d5fd7b84072edc97d8c4129c80ebae67b49ef",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -521,7 +536,7 @@
    "versao_anterior": "9f8f7a925c403db3cd91617aa8fc5ee34df308ee6afb49f8a3c836511fc65c53",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -596,7 +611,7 @@
    "versao_anterior": "ca94cc020472959fb681849b2d7e51042f2d41014aff193b30cd7eea47c7862c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -724,14 +739,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "ad3b6a3bc8e5a4230776cfaddb7f0b859a67cace747f87427f5652abf0210baa",
-   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nComitê Gestor do IBS, Ministério da Fazenda ",
+   "hash": "4088a4718c7e3391aeb6a77017875d5d280219b4b4d83c2ea5205b9233a2f110",
+   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nComitê Gestor do IBS e Receita Federal emite",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "ff014edc1af4252e3f45f22f554c5c54aeaa593c08c16f9e98847ffc9ad20a73",
+   "versao_anterior": "ad3b6a3bc8e5a4230776cfaddb7f0b859a67cace747f87427f5652abf0210baa",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-23T17:43:07+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -822,6 +837,11 @@
      "em": "2026-12-23T17:43:07+00:00",
      "evento": "alterada",
      "hash": "ad3b6a3bc8e5a4230776cfaddb7f0b859a67cace747f87427f5652abf0210baa"
+    },
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "alterada",
+     "hash": "4088a4718c7e3391aeb6a77017875d5d280219b4b4d83c2ea5205b9233a2f110"
     }
    ]
   },
@@ -841,7 +861,7 @@
    "versao_anterior": "3837f971b0b4a302ffd1ff516932dae6dc9a07a43c6433749be52e875d325e2c",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1006,7 +1026,7 @@
    "versao_anterior": "e8745bfa391a4920697ebdef5911930f2af5784930cfd7a81440ff289a5a689e",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1041,7 +1061,7 @@
    "versao_anterior": "c30335858d56f8060c5dd6ffef8b5e6aa58f80a076542d06d4f185024a6b1c80",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1076,7 +1096,7 @@
    "versao_anterior": "796ab97e7598fde924f97a07be2118dbffa27d05e76f2987f5b0ffa098292a6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1111,7 +1131,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1136,7 +1156,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1311,7 +1331,7 @@
    "versao_anterior": "c2218e84ab6b59aa18c34c690ba0510debc662216a27f8744060302b134629b3",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1421,7 +1441,7 @@
    "versao_anterior": "034de1cd56ba9735fd5e17c2d6c599b25174b7a8f908742b81fc00f3c5c40974",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-18T16:36:42+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1579,14 +1599,14 @@
    "publicado_em": null,
    "url": "https://dfe-portal.svrs.rs.gov.br/NFe/Documentos",
    "fonte_id": "svrs-documentos-nfe",
-   "hash": "5966e80a6797deb015560f4fa32d025b1b44f071ad2205c8f7d52784b63fcab5",
+   "hash": "2160f8a49aa4a4d0010d9ecfa24d15788fc5a45ff660d1abcfb00994fe1f9909",
    "referencia": "Portal da Nota Fiscal Eletrônica - SVRS\nNFe\nPortal da Nota Fiscal Eletrônica - SVRS\nAcesso Restrito SEFAZ\nAlterna a navegação\nAbrir a busca\nBuscar\nBuscar\nInício do menu\nInicial\nHome\nSobre\nAvisos\nNotícias\nServiços\nDocumentos\nLegislação\nMOC Online\nHome\nDocumentos\nImprimir\nManuais\n16/12/2020\nManual de Orientação do Contribuinte - versão 7.00 - Anexo I Leiaute NF-e\nEste documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição do leiaute e regras de validação da NF-e, modelos 55 e 65.\n16/12/2020\nManual de Orientação do Contribuinte - versão 7.00 - Anexo II DANFE\nEste documento é parte integrante do Manual de Orientação do Contribuinte (MOC) e por objetivo a definição das especificações e critérios técnicos para impressão do DANFE.\n16/12/2020\nManual d",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "30ef34e4bde5b09222220aafcbd82ff3eba7a30015b4fe7f0132f74ca6468116",
+   "versao_anterior": "5966e80a6797deb015560f4fa32d025b1b44f071ad2205c8f7d52784b63fcab5",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-10T01:16:20+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1612,6 +1632,11 @@
      "em": "2026-12-10T01:16:20+00:00",
      "evento": "alterada",
      "hash": "5966e80a6797deb015560f4fa32d025b1b44f071ad2205c8f7d52784b63fcab5"
+    },
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "alterada",
+     "hash": "2160f8a49aa4a4d0010d9ecfa24d15788fc5a45ff660d1abcfb00994fe1f9909"
     }
    ]
   },
@@ -1751,7 +1776,7 @@
    "versao_anterior": "1fcf03dcfe1135526a8f40e13aaf511491452eb4ab5bb00db6d00395faf636b7",
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-12-15T08:16:31+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -4041,7 +4066,7 @@
    "versao_anterior": "46d4bb71715c6da397aed2cfe54d6fd06271e9cfd201260fac9afc1173a645ef",
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
    "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -4071,7 +4096,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
    "atualizado_em": "2026-12-16T04:55:51+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -4096,7 +4121,7 @@
    "versao_anterior": "ed9e04ff8b9e75def0eaafcfee9545f8944e14dc8f9974b602e46b33fc8c8f9f",
    "primeira_vez_em": "2026-12-16T04:55:51+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T04:55:51+00:00",
@@ -4141,7 +4166,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4166,7 +4191,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4191,7 +4216,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-16T20:08:16+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4216,7 +4241,7 @@
    "versao_anterior": "186a5ef8bea987aefc565845d29326f2c53c569d91ee23dc8c8b7652466a58f6",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4256,7 +4281,7 @@
    "versao_anterior": "668d5a7e5f5c00d1914087ba6b46bb890e0c26aeac12729496b44a38a5044571",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4296,7 +4321,7 @@
    "versao_anterior": "f7da135aad210b63ce5d732a5fcd909a323cf26775877b66a5f9393afb68cb04",
    "primeira_vez_em": "2026-12-16T20:08:16+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-16T20:08:16+00:00",
@@ -4336,7 +4361,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-17T17:03:22+00:00",
    "atualizado_em": "2026-12-17T17:03:22+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-17T17:03:22+00:00",
@@ -4361,7 +4386,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-19T15:40:21+00:00",
    "atualizado_em": "2026-12-19T15:40:21+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-19T15:40:21+00:00",
@@ -4386,7 +4411,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-20T15:56:31+00:00",
    "atualizado_em": "2026-12-20T15:56:31+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-20T15:56:31+00:00",
@@ -4411,7 +4436,7 @@
    "versao_anterior": "a0b5a7b77518e21e3a65cd9dff4ed49603b4a972bb42819efd5d75499d8f16fd",
    "primeira_vez_em": "2026-12-21T20:02:53+00:00",
    "atualizado_em": "2026-12-22T17:50:02+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-21T20:02:53+00:00",
@@ -4446,7 +4471,7 @@
    "versao_anterior": "d4e475ea7d71a7d35300a91a1808c83e97b882de29209321c36a5e069226b13b",
    "primeira_vez_em": "2026-12-21T20:02:53+00:00",
    "atualizado_em": "2026-12-21T20:02:53+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-21T20:02:53+00:00",
@@ -4476,7 +4501,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-23T17:43:07+00:00",
    "atualizado_em": "2026-12-23T17:43:07+00:00",
-   "verificado_em": "2026-12-23T17:43:07+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
    "historico": [
     {
      "em": "2026-12-23T17:43:07+00:00",
@@ -4484,8 +4509,58 @@
      "hash": "b79aa542f5c3bf295b90726f3e18ed09972be49287f0091790e29971328bc378"
     }
    ]
+  },
+  {
+   "id": "a90f7015d940",
+   "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+   "tipo": "Comunicado institucional (não equivale a norma)",
+   "orgao": "Comitê Gestor do IBS",
+   "numero": "não identificado no texto",
+   "publicado_em": null,
+   "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+   "fonte_id": "cgibs-noticias-rtc",
+   "hash": "af99da24fc4e6429994115c57aace91385c4f6756ddb1dbff04d9d56b853b9ed",
+   "referencia": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nCont",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-24T17:31:40+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
+   "historico": [
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "identificada",
+     "hash": "af99da24fc4e6429994115c57aace91385c4f6756ddb1dbff04d9d56b853b9ed"
+    }
+   ]
+  },
+  {
+   "id": "63f8863b755b",
+   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "24/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "476576f33fd417b419a60f32303ecf4fc022ae954943f1ab99d38a33077161cb",
+   "referencia": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\n",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-24T17:31:40+00:00",
+   "atualizado_em": "2026-12-24T17:31:40+00:00",
+   "verificado_em": "2026-12-24T17:31:40+00:00",
+   "historico": [
+    {
+     "em": "2026-12-24T17:31:40+00:00",
+     "evento": "identificada",
+     "hash": "476576f33fd417b419a60f32303ecf4fc022ae954943f1ab99d38a33077161cb"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-12-23T17:43:07+00:00",
+ "ultima_verificacao": "2026-12-24T17:31:40+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }
