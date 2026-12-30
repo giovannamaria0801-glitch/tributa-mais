@@ -437,6 +437,14 @@ Publicado em
 Atualizado em
 28/06/2022 09h33
 Tributação
+Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial
+Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.
+30/12/2026
+Tributação
+Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027
+Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.
+30/12/2026
+Tributação
 Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas
 Produtores rurais pessoas físicas já inscritos no CNPJ e enquadrados como contribuintes obrigatórios do IBS e da CBS não precisam atualizar seus dados cadastrais em razão das novas funcionalidades.
 17/12/2026
@@ -550,14 +558,6 @@ Tributação
 Receita lança nova versão do Painel Nacional de Tributação sobre o Consumo da Reforma Tributária (RTC)
 As melhorias abrangem a API, a apuração assistida da CBS e novas ferramentas de gestão de créditos e pagamentos.
 19/05/2026
-Tributação
-IRPF 2026: Número de declarações supera 25 milhões e retenção em malha cai para 5,6%
-O prazo final de entrega é o último minuto do dia 29 de maio de 2026.
-18/05/2026
-Tributação
-Receita Federal já recebeu mais de 15 milhões de declarações do Imposto de Renda 2026
-Prazo termina no dia 29 de maio.
-23/04/2026
 Leia todas...
 Assuntos
 Catálogo de Serviços
