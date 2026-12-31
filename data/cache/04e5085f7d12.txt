@@ -437,6 +437,14 @@ Publicado em
 Atualizado em
 28/06/2022 09h33
 Tributação
+Receita Federal extingue fator de ajuste para regularização de obras de construção civil
+Benefício criado para estimular a formalização de trabalhadores na construção civil vinha sendo utilizado em desacordo com sua finalidade original; medida busca reforçar a conformidade tributária e trabalhista.
+31/12/2026
+Tributação
+Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária
+Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.
+31/12/2026
+Tributação
 Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial
 Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.
 30/12/2026
@@ -444,6 +452,10 @@ Tributação
 Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027
 Medida assegura a continuidade da atual sistemática de tributação nos meses de janeiro e fevereiro de 2027 e esclarece quais mudanças permanecem previstas para o início do ano.
 30/12/2026
+Tributação
+Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país
+Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários
+31/12/2026
 Tributação
 Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas
 Produtores rurais pessoas físicas já inscritos no CNPJ e enquadrados como contribuintes obrigatórios do IBS e da CBS não precisam atualizar seus dados cadastrais em razão das novas funcionalidades.
@@ -546,18 +558,6 @@ Tributação
 A Receita Federal, em parceria com o Conselho Federal de Contabilidade, abordou o Fundo de Compensação de Benefícios Fiscais
 Módulo do curso apresenta como o FCBF garantirá equilíbrio e segurança na reforma tributária.
 10/06/2026
-Tributação
-Receita Federal esclarece as regras para uso de créditos de PIS/Cofins na transição para a CBS
-Receita Federal esclarece que os saldos credores de PIS/Pasep e Cofins estão preservados na transição para a CBS e poderão ser utilizados por meio de compensação ou ressarcimento, com procedimentos simplificados no PER/DCOMP Web
-03/06/2026
-Tributação
-IRPF 2026 registra recorde de entrega de declarações
-Receita Federal recebeu 44,3 milhões de declarações, acima da expectativa inicial, em uma campanha marcada pelo crescimento da declaração pré-preenchida e pela ampliação do uso dos canais digitais.
-01/06/2026
-Tributação
-Receita lança nova versão do Painel Nacional de Tributação sobre o Consumo da Reforma Tributária (RTC)
-As melhorias abrangem a API, a apuração assistida da CBS e novas ferramentas de gestão de créditos e pagamentos.
-19/05/2026
 Leia todas...
 Assuntos
 Catálogo de Serviços

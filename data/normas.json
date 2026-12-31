@@ -16,7 +16,7 @@
    "versao_anterior": "e279cf9b8d1991ddd5b3fb8c76d833c67f5bbb524217500770ca09fd5aac28bc",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -106,7 +106,7 @@
    "versao_anterior": "e9d36bbb27dae7d24033120095bf094c01d94d208ef8e01835f37fb80412c497",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -236,7 +236,7 @@
    "versao_anterior": "1e70dbede7afa67d49c3fecf271d01c50fb49ee00e3cd188a950b1a40c51ce11",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-25T17:28:59+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -349,14 +349,14 @@
    "publicado_em": null,
    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "fonte_id": "rfb-legislacao-rtc",
-   "hash": "e6f54df976dfd64c41b6d1c4217a8c869b0a710e304ea4456ac6d16a6e841cd5",
+   "hash": "5c0f650ef088c9020f33eb880576fc8e7faec2122005afc427b4311a6c673ff1",
    "referencia": "Programa da Reforma Tributária do Consumo — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nCon",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "c644f4aaebcd2fe6f098896ee2fbdb18110220e23c33bc48fc8e5cb8a6bdd870",
+   "versao_anterior": "e6f54df976dfd64c41b6d1c4217a8c869b0a710e304ea4456ac6d16a6e841cd5",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -482,6 +482,11 @@
      "em": "2026-12-30T22:58:45+00:00",
      "evento": "alterada",
      "hash": "e6f54df976dfd64c41b6d1c4217a8c869b0a710e304ea4456ac6d16a6e841cd5"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "5c0f650ef088c9020f33eb880576fc8e7faec2122005afc427b4311a6c673ff1"
     }
    ]
   },
@@ -501,7 +506,7 @@
    "versao_anterior": "ce752fb01bdad0cff6431a6b2021b66cee4414b0a97aa49cfdca869742c3a80b",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -581,7 +586,7 @@
    "versao_anterior": "4fbd44d112d23a3bc161374e51be48c940bfb204c332640a7a2dd13cbb6f57cb",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -661,7 +666,7 @@
    "versao_anterior": "05223af77c6b419d46f68c026249bcf3b16a1f41f53b16e5fb0bff4eb0dac91d",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -794,14 +799,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "4088a4718c7e3391aeb6a77017875d5d280219b4b4d83c2ea5205b9233a2f110",
-   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nComitê Gestor do IBS e Receita Federal emite",
+   "hash": "97c4bfc52f5526b6055d9c84713e46ebe38e887cf1a40e7462d785afc3c19d03",
+   "referencia": "CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nResoluções CHAT\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nReceita Federal e Comitê Ges",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "ad3b6a3bc8e5a4230776cfaddb7f0b859a67cace747f87427f5652abf0210baa",
+   "versao_anterior": "4088a4718c7e3391aeb6a77017875d5d280219b4b4d83c2ea5205b9233a2f110",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-24T17:31:40+00:00",
-   "verificado_em": "2026-12-29T18:29:28+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -897,6 +902,11 @@
      "em": "2026-12-24T17:31:40+00:00",
      "evento": "alterada",
      "hash": "4088a4718c7e3391aeb6a77017875d5d280219b4b4d83c2ea5205b9233a2f110"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "97c4bfc52f5526b6055d9c84713e46ebe38e887cf1a40e7462d785afc3c19d03"
     }
    ]
   },
@@ -909,14 +919,14 @@
    "publicado_em": null,
    "url": "https://www.cgibs.gov.br/regulamentos",
    "fonte_id": "cgibs-noticias-rtc",
-   "hash": "61ad4b55033f00211b4586ec22cd4a68aecbf5d1a4f28371eff4144e7529aaa5",
-   "referencia": "Regulamentos - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nInicial\nLegislações\nRegulamen",
+   "hash": "99fae752aad586a4c2345a87c17501ace137328264908e77de593295f814330c",
+   "referencia": "Regulamentos - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nResoluções CHAT\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\nContraste\nContraste\nOuvidoria\nMapa do site\nÁrea restrita\nInício do conteúdo\nInicial\nLegis",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "3837f971b0b4a302ffd1ff516932dae6dc9a07a43c6433749be52e875d325e2c",
+   "versao_anterior": "61ad4b55033f00211b4586ec22cd4a68aecbf5d1a4f28371eff4144e7529aaa5",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-12T03:56:27+00:00",
-   "verificado_em": "2026-12-29T18:29:28+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -957,6 +967,11 @@
      "em": "2026-12-12T03:56:27+00:00",
      "evento": "alterada",
      "hash": "61ad4b55033f00211b4586ec22cd4a68aecbf5d1a4f28371eff4144e7529aaa5"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "99fae752aad586a4c2345a87c17501ace137328264908e77de593295f814330c"
     }
    ]
   },
@@ -1081,7 +1096,7 @@
    "versao_anterior": "49e673ce64c4be6d3a28d318f5dc0967874250714c0afce2ebfc74e48ad31ce8",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1121,7 +1136,7 @@
    "versao_anterior": "b72bd0220cc881c2f93069d10a1ce00719a8de00b96a335c40db6c600fdc2761",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1161,7 +1176,7 @@
    "versao_anterior": "bdc505e1ba4ce3c605375de768095bcd0cf7e6f0b68786fa44a8b63b2df00b6f",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1201,7 +1216,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1226,7 +1241,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-11-11T11:47:01+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1281,7 +1296,7 @@
    "versao_anterior": "1d45aac1242ad62da243d93c8319590cd592ce21693d8bb0a8dc5f3af41df722",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1399,14 +1414,14 @@
    "publicado_em": "24/03/2022",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/tributacao-2",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "7a18aa104ac7d614580940d057c9e396fe5adce5b2a63acaa67ce5c05f091b15",
+   "hash": "c95a6237d2ed3ae9b64b29093ddd28cea5b3da3f158126a472093b921fcd596e",
    "referencia": "Tributação — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pagamentos\nConsultar pagamentos\nParcelar dívidas\nConsultar parcelamentos\nFazer acor",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "20c39c90234c559549665a31ac1d6e2b585bd14d61a081f455216cec7ea28cb2",
+   "versao_anterior": "7a18aa104ac7d614580940d057c9e396fe5adce5b2a63acaa67ce5c05f091b15",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1507,6 +1522,11 @@
      "em": "2026-12-30T22:58:45+00:00",
      "evento": "alterada",
      "hash": "7a18aa104ac7d614580940d057c9e396fe5adce5b2a63acaa67ce5c05f091b15"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "c95a6237d2ed3ae9b64b29093ddd28cea5b3da3f158126a472093b921fcd596e"
     }
    ]
   },
@@ -1519,14 +1539,14 @@
    "publicado_em": null,
    "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/",
    "fonte_id": "rfb-noticias-rtc",
-   "hash": "40c1b001d2a3b6a6ce93eea32b0b809a20921237e8b6d1a176165a311869e395",
+   "hash": "647f199c936f4c177301d9bf8cb28dc5d61743aa8f74f3811820e82b2c3bff14",
    "referencia": "Simples Nacional\nSimples Nacional\nTexto da pesquisa\nServiços Públicos\nConsulta Optantes\nPGMEI - Programa Gerador do DAS para o MEI\nDASN SIMEI - Declaração Anual para o MEI\nServiços com Controle de Acesso\nSimples Nacional\nSimei\nEntes Federados\nPortal dos Entes Federados\nConvênios\nNotícias\nConteúdo de Apoio\nManuais\nLegislação\nEstatísticas\nAgenda\nCanais de Atendimento\nPerguntas Frequentes\nFale Conosco\nOuvidoria\nNFS-e MEI\nEmpresas & Negócios\nCNM - Confederação Nacional de Municípios\nABRASF\nSEBRAE\nOpção pelo regime regular de IBS e CBS\nServiços em Destaque\nOpção pelo Simples Nacional\nSolicitar opção pelo Simples Nacional\nAcompanhamento da Opção pelo Simples Nacional\nAcompanhamento da Formalização da Opção pelo Simples Nacional\nCancelamento da Opção pelo Simples Nacional\nSolicitar cancelamento d",
    "resumo_ia": null,
    "status": "atualizada_posteriormente",
-   "versao_anterior": "034de1cd56ba9735fd5e17c2d6c599b25174b7a8f908742b81fc00f3c5c40974",
+   "versao_anterior": "40c1b001d2a3b6a6ce93eea32b0b809a20921237e8b6d1a176165a311869e395",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
-   "atualizado_em": "2026-12-18T16:36:42+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1567,6 +1587,11 @@
      "em": "2026-12-18T16:36:42+00:00",
      "evento": "alterada",
      "hash": "40c1b001d2a3b6a6ce93eea32b0b809a20921237e8b6d1a176165a311869e395"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "647f199c936f4c177301d9bf8cb28dc5d61743aa8f74f3811820e82b2c3bff14"
     }
    ]
   },
@@ -1691,7 +1716,7 @@
    "versao_anterior": "5966e80a6797deb015560f4fa32d025b1b44f071ad2205c8f7d52784b63fcab5",
    "primeira_vez_em": "2026-11-11T11:47:01+00:00",
    "atualizado_em": "2026-12-24T17:31:40+00:00",
-   "verificado_em": "2026-12-29T18:29:28+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-11T11:47:01+00:00",
@@ -1861,7 +1886,7 @@
    "versao_anterior": "1d45aac1242ad62da243d93c8319590cd592ce21693d8bb0a8dc5f3af41df722",
    "primeira_vez_em": "2026-11-12T11:48:44+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-11-12T11:48:44+00:00",
@@ -4506,7 +4531,7 @@
    "versao_anterior": "2f32d1a0bc7eca173072558dab181351b5b74b8f1b96b4b4332163cd070caf02",
    "primeira_vez_em": "2026-12-19T15:40:21+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-19T15:40:21+00:00",
@@ -4581,7 +4606,7 @@
    "versao_anterior": "b2b26a917ec0a70302887801d15db5c9997b54bdf9b9c99be8fb33015f20ddc7",
    "primeira_vez_em": "2026-12-21T20:02:53+00:00",
    "atualizado_em": "2026-12-26T16:46:00+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-21T20:02:53+00:00",
@@ -4621,7 +4646,7 @@
    "versao_anterior": "77b20780e16f57183848291554f36dfc016739d31ae85b29cc41c2bd701a4c59",
    "primeira_vez_em": "2026-12-21T20:02:53+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-21T20:02:53+00:00",
@@ -4706,7 +4731,7 @@
    "versao_anterior": "476576f33fd417b419a60f32303ecf4fc022ae954943f1ab99d38a33077161cb",
    "primeira_vez_em": "2026-12-24T17:31:40+00:00",
    "atualizado_em": "2026-12-27T17:15:33+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-24T17:31:40+00:00",
@@ -4736,7 +4761,7 @@
    "versao_anterior": "70e869d67ad88336889aac895fc236658b368945d7782d3493f343b1683858a9",
    "primeira_vez_em": "2026-12-29T18:29:28+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-29T18:29:28+00:00",
@@ -4766,7 +4791,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-29T18:29:28+00:00",
    "atualizado_em": "2026-12-29T18:29:28+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-29T18:29:28+00:00",
@@ -4791,7 +4816,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-29T18:29:28+00:00",
    "atualizado_em": "2026-12-29T18:29:28+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-29T18:29:28+00:00",
@@ -4809,19 +4834,24 @@
    "publicado_em": "30/12/2026",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mudancas-na-tributacao-do-simples-nacional-sao-adiadas-para-marco-de-2027",
    "fonte_id": "mf-noticias-rtc",
-   "hash": "a94a6ef4c0152426e0ae01c4af230e5758ebfe69fb293ba6458d83376daf9f84",
+   "hash": "56a587925435b042905fef76daf8ce383b1e56dd7ca12a112fef10bc77b1a43e",
    "referencia": "Mudanças na tributação do Simples Nacional são adiadas para março de 2027 — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico Sustentável\nFundos Clim",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "a94a6ef4c0152426e0ae01c4af230e5758ebfe69fb293ba6458d83376daf9f84",
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
-   "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
      "evento": "identificada",
      "hash": "a94a6ef4c0152426e0ae01c4af230e5758ebfe69fb293ba6458d83376daf9f84"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "56a587925435b042905fef76daf8ce383b1e56dd7ca12a112fef10bc77b1a43e"
     }
    ]
   },
@@ -4834,19 +4864,24 @@
    "publicado_em": "30/12/2026",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
    "fonte_id": "mf-noticias-rtc",
-   "hash": "7af7542f7d1440e927fe09705be0ca83eaaf7e3f6fc36f4603d59a1783ae8de8",
+   "hash": "954bc89b2ce3afc28009d9151a48d42e0b0b08613fe4d6f575d2e1aba15849db",
    "referencia": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027 — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Eco",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "7af7542f7d1440e927fe09705be0ca83eaaf7e3f6fc36f4603d59a1783ae8de8",
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
-   "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
      "evento": "identificada",
      "hash": "7af7542f7d1440e927fe09705be0ca83eaaf7e3f6fc36f4603d59a1783ae8de8"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "954bc89b2ce3afc28009d9151a48d42e0b0b08613fe4d6f575d2e1aba15849db"
     }
    ]
   },
@@ -4859,19 +4894,24 @@
    "publicado_em": "30/12/2026",
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
    "fonte_id": "mf-noticias-rtc",
-   "hash": "b9a5c9f90c3cdcb2a6b307162c135ba636865f93b737b8b18cbe4155e18748b5",
+   "hash": "63457865b4411f32ff5217c27f5fe1edd8f3975f5e8d688ac47974134ad79219",
    "referencia": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o",
    "resumo_ia": null,
-   "status": "identificada",
-   "versao_anterior": null,
+   "status": "atualizada_posteriormente",
+   "versao_anterior": "b9a5c9f90c3cdcb2a6b307162c135ba636865f93b737b8b18cbe4155e18748b5",
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
-   "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
      "evento": "identificada",
      "hash": "b9a5c9f90c3cdcb2a6b307162c135ba636865f93b737b8b18cbe4155e18748b5"
+    },
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "alterada",
+     "hash": "63457865b4411f32ff5217c27f5fe1edd8f3975f5e8d688ac47974134ad79219"
     }
    ]
   },
@@ -4891,7 +4931,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
@@ -4916,7 +4956,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
@@ -4941,7 +4981,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
@@ -4966,7 +5006,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
@@ -4991,7 +5031,7 @@
    "versao_anterior": null,
    "primeira_vez_em": "2026-12-30T22:58:45+00:00",
    "atualizado_em": "2026-12-30T22:58:45+00:00",
-   "verificado_em": "2026-12-30T22:58:45+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
    "historico": [
     {
      "em": "2026-12-30T22:58:45+00:00",
@@ -4999,8 +5039,183 @@
      "hash": "ef4f267326b79b393d6b7906db324447036e9e74c39bba52d18073fa7655be1b"
     }
    ]
+  },
+  {
+   "id": "011f8ee748a3",
+   "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+   "tipo": "Comunicado institucional (não equivale a norma)",
+   "orgao": "Comitê Gestor do IBS",
+   "numero": "não identificado no texto",
+   "publicado_em": null,
+   "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "fonte_id": "cgibs-noticias-rtc",
+   "hash": "d235791cfcb522bc9caea279b351fcba8bdc5aa9d22e7a2309797a1c7967ecff",
+   "referencia": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027 - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nResoluções CHAT\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciament",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "d235791cfcb522bc9caea279b351fcba8bdc5aa9d22e7a2309797a1c7967ecff"
+    }
+   ]
+  },
+  {
+   "id": "888fb279abb1",
+   "titulo": "Receita Federal e CGIBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma",
+   "tipo": "Comunicado institucional (não equivale a norma)",
+   "orgao": "Comitê Gestor do IBS",
+   "numero": "não identificado no texto",
+   "publicado_em": null,
+   "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "fonte_id": "cgibs-noticias-rtc",
+   "hash": "d23e69cf48295d0e03acb0c31db419b9b99a9c802132722a9f4b88650ef645cc",
+   "referencia": "Receita Federal e CGIBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma - CGIBS - Comitê Gestor do IBS\nConteúdo [1]\nMenu [2]\nBusca [3]\nAcessibilidade\nContraste\nContraste\nContato\nMapa do site\nÁrea restrita\nCGIBS - Comitê Gestor do IBS\nAlterna a navegação\nAbrir a busca\nBuscar\nInício do menu\nInicial\nInstitucional\nQuem somos\nConselho Superior\nOrganograma\nRegimento Interno\nÁrea restrita\nImprensa\nNotícias\nCentral de Conteúdo\nGuias\nCartilhas\nComunicados Oficiais\nDocumentos Técnicos\nVídeos\nEditais de Chamamento Público\nLegislações\nLeis\nResoluções\nRegulamentos\nPortarias\nAtos Conjuntos\nRelatórios\nAtos Técnicos Conjuntos\nPortarias DIREX\nPortarias Conjuntas\nResoluções CHAT\nTransparência\nPortal de Serviços\nContratações\nPlano de Contratações Anual\nEditais de Credenciamento\n",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "d23e69cf48295d0e03acb0c31db419b9b99a9c802132722a9f4b88650ef645cc"
+    }
+   ]
+  },
+  {
+   "id": "ed38b7a2ccfd",
+   "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "31/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "f861d4a9512543c4b51115f8389ea078ee2a0529352d42c61ca8525cef74d076",
+   "referencia": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico Sustentável\nFu",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "f861d4a9512543c4b51115f8389ea078ee2a0529352d42c61ca8525cef74d076"
+    }
+   ]
+  },
+  {
+   "id": "20684090e246",
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "31/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "169b4ecb65448244108f3fe99a843171d0ae8726cdb9368fcf2e42ca61afe2df",
+   "referencia": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\nDesenvolvimento Econômico Sustentável\nFundos ",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "169b4ecb65448244108f3fe99a843171d0ae8726cdb9368fcf2e42ca61afe2df"
+    }
+   ]
+  },
+  {
+   "id": "2f4ed68c1478",
+   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Ministério da Fazenda",
+   "numero": "não identificado no texto",
+   "publicado_em": "31/12/2026",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+   "fonte_id": "mf-noticias-rtc",
+   "hash": "f9f14ce6a211299a944e77123a5e8145fafc63eab72aacf69f5ab09d52455b5b",
+   "referencia": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial — Ministério da Fazenda\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nMinistério da Fazenda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nComposição\nOrganograma\nQuem é Quem\nÓrgãos\nÓrgãos de Assistência Direta\nÓrgãos Específicos Singulares\nÓrgãos Colegiados\nEntidades Vinculadas\nAssuntos\nNotícias\n2026\n2025\n2024\n2023\nApostas e Loterias\nConselho Monetário Nacional\nComo funciona o CNM\n",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "f9f14ce6a211299a944e77123a5e8145fafc63eab72aacf69f5ab09d52455b5b"
+    }
+   ]
+  },
+  {
+   "id": "2c2648e3159f",
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "31/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "11eb0a9ee82e2b1d8cae2452865af3035ea3398b674583c2bdfedc938eddf707",
+   "referencia": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar impostos\nAlterar pag",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "11eb0a9ee82e2b1d8cae2452865af3035ea3398b674583c2bdfedc938eddf707"
+    }
+   ]
+  },
+  {
+   "id": "cb97ded50562",
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "tipo": "Notícia institucional (não equivale a norma)",
+   "orgao": "Receita Federal do Brasil",
+   "numero": "não identificado no texto",
+   "publicado_em": "31/12/2026",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+   "fonte_id": "rfb-noticias-rtc",
+   "hash": "a3d1645d3bfd135fb1b44ba8d79001cab0451291759c8dd23bea014096229e3d",
+   "referencia": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país — Receita Federal\nIr para o\nConteúdo\n1\nIr para a\nPágina Inicial\n2\nIr para o menu de\nNavegação\n3\nIr para a\nBusca\n4\nIr para o\nMapa do site\n5\nAtenção!\nSeu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente.\nAbrir menu principal de navegação\nReceita Federal\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nenem\nimposto de renda\nTermos mais buscados\nDesenrola Brasil\nmei\nassinatura\nAssuntos\nCatálogo de Serviços\nNotícias\nTodas as notícias\nArrecadação e Cobrança\nCidadania Fiscal\nCombate ao contrabando\nCombate à corrupção\nCombate à sonegação\nInstitucional\nServiços\nTributação\n• Acordos, Pagamentos e Parcelamentos\nConsultar dívidas e pendências\nPagar im",
+   "resumo_ia": null,
+   "status": "identificada",
+   "versao_anterior": null,
+   "primeira_vez_em": "2026-12-31T18:23:16+00:00",
+   "atualizado_em": "2026-12-31T18:23:16+00:00",
+   "verificado_em": "2026-12-31T18:23:16+00:00",
+   "historico": [
+    {
+     "em": "2026-12-31T18:23:16+00:00",
+     "evento": "identificada",
+     "hash": "a3d1645d3bfd135fb1b44ba8d79001cab0451291759c8dd23bea014096229e3d"
+    }
+   ]
   }
  ],
- "ultima_verificacao": "2026-12-30T22:58:45+00:00",
+ "ultima_verificacao": "2026-12-31T18:23:16+00:00",
  "aviso": "Conteúdo automatizado; resumos de IA pendentes de revisão humana."
 }

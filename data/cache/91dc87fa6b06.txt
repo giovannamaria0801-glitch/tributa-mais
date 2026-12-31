@@ -39,6 +39,7 @@ Relatórios
 Atos Técnicos Conjuntos
 Portarias DIREX
 Portarias Conjuntas
+Resoluções CHAT
 Transparência
 Portal de Serviços
 Contratações
@@ -97,6 +98,7 @@ Relatórios
 Atos Técnicos Conjuntos
 Portarias DIREX
 Portarias Conjuntas
+Resoluções CHAT
 Transparência
 Portal de Serviços
 Contratações
